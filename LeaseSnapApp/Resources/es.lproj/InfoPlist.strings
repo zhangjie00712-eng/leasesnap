@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "LeaseSnap usa la cámara para fotos de entrada, salida y medidores con guía de alineación.";
+"NSPhotoLibraryUsageDescription" = "LeaseSnap accede a tus fotos para importar evidencia o elegir tu logotipo.";
+"NSPhotoLibraryAddUsageDescription" = "LeaseSnap guarda imágenes de inspección en tu galería cuando lo solicitas.";
+"NSLocationWhenInUseUsageDescription" = "LeaseSnap agrega opcionalmente la ubicación GPS y dirección a tus fotos de inspección.";

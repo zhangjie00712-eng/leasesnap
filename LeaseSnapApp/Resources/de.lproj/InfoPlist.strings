@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "LeaseSnap nutzt die Kamera für Einzugs-, Auszugs- und Zählerfotos mit Überlagerungshilfe.";
+"NSPhotoLibraryUsageDescription" = "LeaseSnap greift auf Ihre Fotos zu, um Objektfotos oder ein Firmenlogo auszuwählen.";
+"NSPhotoLibraryAddUsageDescription" = "LeaseSnap speichert exportierte Übergabebilder auf Wunsch in Ihrer Mediathek.";
+"NSLocationWhenInUseUsageDescription" = "LeaseSnap fügt optional GPS-Position und Adresse als Nachweis in Übergabefotos ein.";

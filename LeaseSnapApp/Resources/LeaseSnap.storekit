@@ -1,0 +1,138 @@
+{
+  "identifier" : "A2E8C4B0-7D1F-4B9E-8C2A-6F5E4D3C2B01",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "49.99",
+      "familyShareable" : false,
+      "internalID" : "LSLFT001",
+      "localizations" : [
+        {
+          "description" : "One-time purchase. Unlimited properties, dual signatures, SHA-256 seals, meters & CSV forever.",
+          "displayName" : "LeaseSnap Pro Lifetime",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "Einmalkauf. Unbegrenzte Objekte, Doppel-Unterschrift, SHA-256, Zähler & CSV dauerhaft.",
+          "displayName" : "LeaseSnap Pro Dauerhaft",
+          "locale" : "de_DE"
+        },
+        {
+          "description" : "Pago único. Propiedades ilimitadas, doble firma, sello SHA-256, medidores y CSV siempre.",
+          "displayName" : "LeaseSnap Pro Vitalicio",
+          "locale" : "es_MX"
+        },
+        {
+          "description" : "Achat unique. Biens illimités, double signature, sceau SHA-256, compteurs et CSV à vie.",
+          "displayName" : "LeaseSnap Pro À vie",
+          "locale" : "fr_FR"
+        }
+      ],
+      "productID" : "io.github.zhangjie00712.leasesnap.pro.lifetime",
+      "referenceName" : "LeaseSnap Pro Lifetime",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : []
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "LSGRP001",
+      "localizations" : [
+        {
+          "description" : "Unlimited Move-In/Move-Out inspection reports with meters, keys, dual signatures and SHA-256 seals.",
+          "displayName" : "LeaseSnap Pro",
+          "locale" : "en_US"
+        }
+      ],
+      "name" : "LeaseSnap Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "29.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "LSANN001",
+          "introductoryOffer" : {
+            "internalID" : "LSTRL001",
+            "numberOfPeriods" : 1,
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P1W"
+          },
+          "localizations" : [
+            {
+              "description" : "Unlimited properties, dual signatures, SHA-256 PDF seal, meters & deposit CSV.",
+              "displayName" : "LeaseSnap Pro Annual",
+              "locale" : "en_US"
+            },
+            {
+              "description" : "Unbegrenzte Objekte, Doppel-Unterschrift, SHA-256-Siegel, Zähler & Kautions-CSV.",
+              "displayName" : "LeaseSnap Pro Jahr",
+              "locale" : "de_DE"
+            },
+            {
+              "description" : "Propiedades ilimitadas, doble firma, sello SHA-256, medidores y CSV.",
+              "displayName" : "LeaseSnap Pro Anual",
+              "locale" : "es_MX"
+            },
+            {
+              "description" : "Biens illimités, double signature, sceau SHA-256, compteurs et CSV.",
+              "displayName" : "LeaseSnap Pro Annuel",
+              "locale" : "fr_FR"
+            }
+          ],
+          "productID" : "io.github.zhangjie00712.leasesnap.pro.annual",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "LeaseSnap Pro Annual",
+          "subscriptionGroupID" : "LSGRP001",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "5.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "LSMON001",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Flexible monthly access for active moves & turnovers.",
+              "displayName" : "LeaseSnap Pro Monthly",
+              "locale" : "en_US"
+            },
+            {
+              "description" : "Flexibler Monatszugang für laufende Umzüge & Übergaben.",
+              "displayName" : "LeaseSnap Pro Monat",
+              "locale" : "de_DE"
+            },
+            {
+              "description" : "Acceso mensual flexible para mudanzas y entregas.",
+              "displayName" : "LeaseSnap Pro Mensual",
+              "locale" : "es_MX"
+            },
+            {
+              "description" : "Accès mensuel flexible pour vos entrées et sorties.",
+              "displayName" : "LeaseSnap Pro Mensuel",
+              "locale" : "fr_FR"
+            }
+          ],
+          "productID" : "io.github.zhangjie00712.leasesnap.pro.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "LeaseSnap Pro Monthly",
+          "subscriptionGroupID" : "LSGRP001",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

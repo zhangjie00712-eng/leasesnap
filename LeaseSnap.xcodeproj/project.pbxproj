@@ -1,0 +1,698 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		2BE4B637B1FC022009CAC651 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "Inspection.swift";
+			path = "Sources/LeaseKit/Models/Inspection.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		8AF0BFD28EE319DC33E16164 = {
+			isa = PBXBuildFile;
+			fileRef = 2BE4B637B1FC022009CAC651;
+		};
+		C2F6AC21B015F776ACCBDD1F = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "LeasePaywallPolicy.swift";
+			path = "Sources/LeaseKit/Services/LeasePaywallPolicy.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		3D93C7A970914A3F53C0BC8B = {
+			isa = PBXBuildFile;
+			fileRef = C2F6AC21B015F776ACCBDD1F;
+		};
+		60EFF863636F3789C5F9FB52 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "LocalInspectionStore.swift";
+			path = "Sources/LeaseKit/Services/LocalInspectionStore.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		E5585032E3713789F1EE2275 = {
+			isa = PBXBuildFile;
+			fileRef = 60EFF863636F3789C5F9FB52;
+		};
+		6A9237BDDBBF9899031525DE = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "ReportIntegrityService.swift";
+			path = "Sources/LeaseKit/Services/ReportIntegrityService.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		A23375D41CDA6EC6DD683311 = {
+			isa = PBXBuildFile;
+			fileRef = 6A9237BDDBBF9899031525DE;
+		};
+		A0DBF11E405A1EA751BF7DDE = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "DesignSystem.swift";
+			path = "LeaseSnapApp/App/DesignSystem.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		178B71393B31EDD36EB896E5 = {
+			isa = PBXBuildFile;
+			fileRef = A0DBF11E405A1EA751BF7DDE;
+		};
+		9207A4D09318DB85E9F15CD0 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "LeaseEnvironment.swift";
+			path = "LeaseSnapApp/App/LeaseEnvironment.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		81D83589BFD2913BCA4650D7 = {
+			isa = PBXBuildFile;
+			fileRef = 9207A4D09318DB85E9F15CD0;
+		};
+		A54F819D13D8C8175E58E2D7 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "LeaseSnapApp.swift";
+			path = "LeaseSnapApp/App/LeaseSnapApp.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		4FF419C69ABDCCA46504C324 = {
+			isa = PBXBuildFile;
+			fileRef = A54F819D13D8C8175E58E2D7;
+		};
+		22B219D71E1B3798A9E79BF9 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "BeforeAfterSliderView.swift";
+			path = "LeaseSnapApp/Features/Capture/BeforeAfterSliderView.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		ADAA7EA45185DFCD034012E6 = {
+			isa = PBXBuildFile;
+			fileRef = 22B219D71E1B3798A9E79BF9;
+		};
+		EED05FAF92CEB6F27E891C6B = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "GhostCameraView.swift";
+			path = "LeaseSnapApp/Features/Capture/GhostCameraView.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		E8781FA8192F93B56B06067D = {
+			isa = PBXBuildFile;
+			fileRef = EED05FAF92CEB6F27E891C6B;
+		};
+		55A89BF6A86A46EF2DA2E4E5 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "PhotoMarkupView.swift";
+			path = "LeaseSnapApp/Features/Capture/PhotoMarkupView.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		BF756ED8C61E4198B4B8D712 = {
+			isa = PBXBuildFile;
+			fileRef = 55A89BF6A86A46EF2DA2E4E5;
+		};
+		D7A6628CE94C5D42A247CB3F = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "HandoverExportSheet.swift";
+			path = "LeaseSnapApp/Features/Export/HandoverExportSheet.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		D5E7BD6FEFB052FD5F34407F = {
+			isa = PBXBuildFile;
+			fileRef = D7A6628CE94C5D42A247CB3F;
+		};
+		F346C94410A69C0CC522BC75 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "PDFPreviewSheet.swift";
+			path = "LeaseSnapApp/Features/Export/PDFPreviewSheet.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		96EC5E7FC835F45508C1FF02 = {
+			isa = PBXBuildFile;
+			fileRef = F346C94410A69C0CC522BC75;
+		};
+		62CBFA92F04F564799FFAF23 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "ShareSheet.swift";
+			path = "LeaseSnapApp/Features/Export/ShareSheet.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		EC16EC559487A598CBB2FBE6 = {
+			isa = PBXBuildFile;
+			fileRef = 62CBFA92F04F564799FFAF23;
+		};
+		0DED2E60C86C3F853F36FAFA = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "SignaturePadView.swift";
+			path = "LeaseSnapApp/Features/Export/SignaturePadView.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		CDC9F1A8DC416CDEA6150A27 = {
+			isa = PBXBuildFile;
+			fileRef = 0DED2E60C86C3F853F36FAFA;
+		};
+		AA88F64B74FED66DE94EBDF3 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "InspectionDetailView.swift";
+			path = "LeaseSnapApp/Features/Inspections/InspectionDetailView.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		788334B6C50FE62F8C1DFCA4 = {
+			isa = PBXBuildFile;
+			fileRef = AA88F64B74FED66DE94EBDF3;
+		};
+		71D679EB4C899CC69EA01EAB = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "InspectionsListView.swift";
+			path = "LeaseSnapApp/Features/Inspections/InspectionsListView.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		E9CA372F599C05BA09F60FC8 = {
+			isa = PBXBuildFile;
+			fileRef = 71D679EB4C899CC69EA01EAB;
+		};
+		61BEE234DC82312106AE03BE = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "NewInspectionSheet.swift";
+			path = "LeaseSnapApp/Features/Inspections/NewInspectionSheet.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		648F9D9FE6645A38DC689499 = {
+			isa = PBXBuildFile;
+			fileRef = 61BEE234DC82312106AE03BE;
+		};
+		8C9F4A79FD3CF600B19CD44E = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "OnboardingFlowView.swift";
+			path = "LeaseSnapApp/Features/Onboarding/OnboardingFlowView.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		206E4B535222F1FA7F73FA74 = {
+			isa = PBXBuildFile;
+			fileRef = 8C9F4A79FD3CF600B19CD44E;
+		};
+		DCC9D6B3898428085F444E37 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "PaywallView.swift";
+			path = "LeaseSnapApp/Features/Paywall/PaywallView.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		9A865AC718F72821A1881D78 = {
+			isa = PBXBuildFile;
+			fileRef = DCC9D6B3898428085F444E37;
+		};
+		994C34B7E0797F1F81154882 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "SettingsView.swift";
+			path = "LeaseSnapApp/Features/Settings/SettingsView.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		40B0E8B1D79916F6E68286DB = {
+			isa = PBXBuildFile;
+			fileRef = 994C34B7E0797F1F81154882;
+		};
+		9A6E267FCC3B6671D837DD55 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "HandoverPDFRenderer.swift";
+			path = "LeaseSnapApp/Services/HandoverPDFRenderer.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		40F475533845858E1053B790 = {
+			isa = PBXBuildFile;
+			fileRef = 9A6E267FCC3B6671D837DD55;
+		};
+		93001A0021A7D228D2138F7A = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "ImageStorageService.swift";
+			path = "LeaseSnapApp/Services/ImageStorageService.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		1A07C8206CB737E76144D1FF = {
+			isa = PBXBuildFile;
+			fileRef = 93001A0021A7D228D2138F7A;
+		};
+		592F64F3FDE0D5C2A99681F8 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "LocationService.swift";
+			path = "LeaseSnapApp/Services/LocationService.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		7FF13047CDA8B7F467F8EE89 = {
+			isa = PBXBuildFile;
+			fileRef = 592F64F3FDE0D5C2A99681F8;
+		};
+		CDA47C5F96E5323193DD886A = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "ReminderNotificationService.swift";
+			path = "LeaseSnapApp/Services/ReminderNotificationService.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		3E786F3EA8010976BB7320D0 = {
+			isa = PBXBuildFile;
+			fileRef = CDA47C5F96E5323193DD886A;
+		};
+		4044EFC0FA1CABB7D71E9138 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "StoreKitManager.swift";
+			path = "LeaseSnapApp/Services/StoreKitManager.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		4B8328A9CCAF6267D9C739E2 = {
+			isa = PBXBuildFile;
+			fileRef = 4044EFC0FA1CABB7D71E9138;
+		};
+		EFD44731E048B07282D271EF = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "WatermarkRenderer.swift";
+			path = "LeaseSnapApp/Services/WatermarkRenderer.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		A46F4C60728CD967F2284121 = {
+			isa = PBXBuildFile;
+			fileRef = EFD44731E048B07282D271EF;
+		};
+		585FF01E091F55A70BBA8FDF = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			name = "Info.plist";
+			path = "LeaseSnapApp/Resources/Info.plist";
+			sourceTree = SOURCE_ROOT;
+		};
+		692A2A6BBE0EC359D44DF631 = {
+			isa = PBXFileReference;
+			lastKnownFileType = folder.assetcatalog;
+			name = "Assets.xcassets";
+			path = "LeaseSnapApp/Resources/Assets.xcassets";
+			sourceTree = SOURCE_ROOT;
+		};
+		DC41E17437EB8BEAFEAF23B5 = {
+			isa = PBXBuildFile;
+			fileRef = 692A2A6BBE0EC359D44DF631;
+		};
+		C4E0D1BA67A4920D7666B74D = {
+			isa = PBXFileReference;
+			lastKnownFileType = text;
+			name = "LeaseSnap.storekit";
+			path = "LeaseSnapApp/Resources/LeaseSnap.storekit";
+			sourceTree = SOURCE_ROOT;
+		};
+		B320D4C0BACF5E3C1D03166E = {
+			isa = PBXBuildFile;
+			fileRef = C4E0D1BA67A4920D7666B74D;
+		};
+		0242C65964B27047764B83F1 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.xml;
+			name = "PrivacyInfo.xcprivacy";
+			path = "LeaseSnapApp/Resources/PrivacyInfo.xcprivacy";
+			sourceTree = SOURCE_ROOT;
+		};
+		51C2EBE0DB7AAE3CFF3B5217 = {
+			isa = PBXBuildFile;
+			fileRef = 0242C65964B27047764B83F1;
+		};
+		A6E70C354E299AE7E22A25F4 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.strings;
+			name = en;
+			path = "LeaseSnapApp/Resources/en.lproj/Localizable.strings";
+			sourceTree = SOURCE_ROOT;
+		};
+		B063EBAC734CEEEEA581F472 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.strings;
+			name = de;
+			path = "LeaseSnapApp/Resources/de.lproj/Localizable.strings";
+			sourceTree = SOURCE_ROOT;
+		};
+		828F7ED2DCD69BFADA95F3CC = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.strings;
+			name = es;
+			path = "LeaseSnapApp/Resources/es.lproj/Localizable.strings";
+			sourceTree = SOURCE_ROOT;
+		};
+		3ABD1E22395FF7143DDA1469 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.strings;
+			name = fr;
+			path = "LeaseSnapApp/Resources/fr.lproj/Localizable.strings";
+			sourceTree = SOURCE_ROOT;
+		};
+		012C3F5A0F0D78BCFFDE1827 = {
+			isa = PBXVariantGroup;
+			children = (
+				A6E70C354E299AE7E22A25F4,
+				B063EBAC734CEEEEA581F472,
+				828F7ED2DCD69BFADA95F3CC,
+				3ABD1E22395FF7143DDA1469,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		A6F92297CB109B5C302FDFF9 = {
+			isa = PBXBuildFile;
+			fileRef = 012C3F5A0F0D78BCFFDE1827;
+		};
+		1A9A1AAAD5E7AD1E3FD778BA = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.strings;
+			name = en;
+			path = "LeaseSnapApp/Resources/en.lproj/InfoPlist.strings";
+			sourceTree = SOURCE_ROOT;
+		};
+		E38B5FE58A4CDFC8E1462C1C = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.strings;
+			name = de;
+			path = "LeaseSnapApp/Resources/de.lproj/InfoPlist.strings";
+			sourceTree = SOURCE_ROOT;
+		};
+		64F29EE3FEC86EF4948128DF = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.strings;
+			name = es;
+			path = "LeaseSnapApp/Resources/es.lproj/InfoPlist.strings";
+			sourceTree = SOURCE_ROOT;
+		};
+		F785568D096FB6C00CD3988F = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.strings;
+			name = fr;
+			path = "LeaseSnapApp/Resources/fr.lproj/InfoPlist.strings";
+			sourceTree = SOURCE_ROOT;
+		};
+		62735E84BEBF67FC8C5C2077 = {
+			isa = PBXVariantGroup;
+			children = (
+				1A9A1AAAD5E7AD1E3FD778BA,
+				E38B5FE58A4CDFC8E1462C1C,
+				64F29EE3FEC86EF4948128DF,
+				F785568D096FB6C00CD3988F,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		B9569BFD838350D88742F776 = {
+			isa = PBXBuildFile;
+			fileRef = 62735E84BEBF67FC8C5C2077;
+		};
+		901AB3C04A7B230BC0035145 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = LeaseSnap.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		2391D27922E64F36E00CC075 = {
+			isa = PBXGroup;
+			children = (
+				2BE4B637B1FC022009CAC651, /* Sources/LeaseKit/Models/Inspection.swift */
+				C2F6AC21B015F776ACCBDD1F, /* Sources/LeaseKit/Services/LeasePaywallPolicy.swift */
+				60EFF863636F3789C5F9FB52, /* Sources/LeaseKit/Services/LocalInspectionStore.swift */
+				6A9237BDDBBF9899031525DE, /* Sources/LeaseKit/Services/ReportIntegrityService.swift */
+			);
+			name = LeaseKit;
+			sourceTree = "<group>";
+		};
+		36581D5C146CF4CE2FF8052E = {
+			isa = PBXGroup;
+			children = (
+				585FF01E091F55A70BBA8FDF,
+				0242C65964B27047764B83F1,
+				692A2A6BBE0EC359D44DF631,
+				C4E0D1BA67A4920D7666B74D,
+				012C3F5A0F0D78BCFFDE1827,
+				62735E84BEBF67FC8C5C2077,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		3DEDF43D73F65350B7BC9E18 = {
+			isa = PBXGroup;
+			children = (
+				A0DBF11E405A1EA751BF7DDE, /* LeaseSnapApp/App/DesignSystem.swift */
+				9207A4D09318DB85E9F15CD0, /* LeaseSnapApp/App/LeaseEnvironment.swift */
+				A54F819D13D8C8175E58E2D7, /* LeaseSnapApp/App/LeaseSnapApp.swift */
+				22B219D71E1B3798A9E79BF9, /* LeaseSnapApp/Features/Capture/BeforeAfterSliderView.swift */
+				EED05FAF92CEB6F27E891C6B, /* LeaseSnapApp/Features/Capture/GhostCameraView.swift */
+				55A89BF6A86A46EF2DA2E4E5, /* LeaseSnapApp/Features/Capture/PhotoMarkupView.swift */
+				D7A6628CE94C5D42A247CB3F, /* LeaseSnapApp/Features/Export/HandoverExportSheet.swift */
+				F346C94410A69C0CC522BC75, /* LeaseSnapApp/Features/Export/PDFPreviewSheet.swift */
+				62CBFA92F04F564799FFAF23, /* LeaseSnapApp/Features/Export/ShareSheet.swift */
+				0DED2E60C86C3F853F36FAFA, /* LeaseSnapApp/Features/Export/SignaturePadView.swift */
+				AA88F64B74FED66DE94EBDF3, /* LeaseSnapApp/Features/Inspections/InspectionDetailView.swift */
+				71D679EB4C899CC69EA01EAB, /* LeaseSnapApp/Features/Inspections/InspectionsListView.swift */
+				61BEE234DC82312106AE03BE, /* LeaseSnapApp/Features/Inspections/NewInspectionSheet.swift */
+				8C9F4A79FD3CF600B19CD44E, /* LeaseSnapApp/Features/Onboarding/OnboardingFlowView.swift */
+				DCC9D6B3898428085F444E37, /* LeaseSnapApp/Features/Paywall/PaywallView.swift */
+				994C34B7E0797F1F81154882, /* LeaseSnapApp/Features/Settings/SettingsView.swift */
+				9A6E267FCC3B6671D837DD55, /* LeaseSnapApp/Services/HandoverPDFRenderer.swift */
+				93001A0021A7D228D2138F7A, /* LeaseSnapApp/Services/ImageStorageService.swift */
+				592F64F3FDE0D5C2A99681F8, /* LeaseSnapApp/Services/LocationService.swift */
+				CDA47C5F96E5323193DD886A, /* LeaseSnapApp/Services/ReminderNotificationService.swift */
+				4044EFC0FA1CABB7D71E9138, /* LeaseSnapApp/Services/StoreKitManager.swift */
+				EFD44731E048B07282D271EF, /* LeaseSnapApp/Services/WatermarkRenderer.swift */
+				36581D5C146CF4CE2FF8052E,
+			);
+			name = LeaseSnapApp;
+			sourceTree = "<group>";
+		};
+		27376E0C7D98A85EF39644D5 = {
+			isa = PBXGroup;
+			children = (
+				901AB3C04A7B230BC0035145,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		171D6C198AE40ED4A040BB61 = {
+			isa = PBXGroup;
+			children = (
+				2391D27922E64F36E00CC075,
+				3DEDF43D73F65350B7BC9E18,
+				27376E0C7D98A85EF39644D5,
+			);
+			sourceTree = "<group>";
+		};
+		8E2EFDB95076DC743E685E80 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8AF0BFD28EE319DC33E16164, /* Sources/LeaseKit/Models/Inspection.swift */
+				3D93C7A970914A3F53C0BC8B, /* Sources/LeaseKit/Services/LeasePaywallPolicy.swift */
+				E5585032E3713789F1EE2275, /* Sources/LeaseKit/Services/LocalInspectionStore.swift */
+				A23375D41CDA6EC6DD683311, /* Sources/LeaseKit/Services/ReportIntegrityService.swift */
+				178B71393B31EDD36EB896E5, /* LeaseSnapApp/App/DesignSystem.swift */
+				81D83589BFD2913BCA4650D7, /* LeaseSnapApp/App/LeaseEnvironment.swift */
+				4FF419C69ABDCCA46504C324, /* LeaseSnapApp/App/LeaseSnapApp.swift */
+				ADAA7EA45185DFCD034012E6, /* LeaseSnapApp/Features/Capture/BeforeAfterSliderView.swift */
+				E8781FA8192F93B56B06067D, /* LeaseSnapApp/Features/Capture/GhostCameraView.swift */
+				BF756ED8C61E4198B4B8D712, /* LeaseSnapApp/Features/Capture/PhotoMarkupView.swift */
+				D5E7BD6FEFB052FD5F34407F, /* LeaseSnapApp/Features/Export/HandoverExportSheet.swift */
+				96EC5E7FC835F45508C1FF02, /* LeaseSnapApp/Features/Export/PDFPreviewSheet.swift */
+				EC16EC559487A598CBB2FBE6, /* LeaseSnapApp/Features/Export/ShareSheet.swift */
+				CDC9F1A8DC416CDEA6150A27, /* LeaseSnapApp/Features/Export/SignaturePadView.swift */
+				788334B6C50FE62F8C1DFCA4, /* LeaseSnapApp/Features/Inspections/InspectionDetailView.swift */
+				E9CA372F599C05BA09F60FC8, /* LeaseSnapApp/Features/Inspections/InspectionsListView.swift */
+				648F9D9FE6645A38DC689499, /* LeaseSnapApp/Features/Inspections/NewInspectionSheet.swift */
+				206E4B535222F1FA7F73FA74, /* LeaseSnapApp/Features/Onboarding/OnboardingFlowView.swift */
+				9A865AC718F72821A1881D78, /* LeaseSnapApp/Features/Paywall/PaywallView.swift */
+				40B0E8B1D79916F6E68286DB, /* LeaseSnapApp/Features/Settings/SettingsView.swift */
+				40F475533845858E1053B790, /* LeaseSnapApp/Services/HandoverPDFRenderer.swift */
+				1A07C8206CB737E76144D1FF, /* LeaseSnapApp/Services/ImageStorageService.swift */
+				7FF13047CDA8B7F467F8EE89, /* LeaseSnapApp/Services/LocationService.swift */
+				3E786F3EA8010976BB7320D0, /* LeaseSnapApp/Services/ReminderNotificationService.swift */
+				4B8328A9CCAF6267D9C739E2, /* LeaseSnapApp/Services/StoreKitManager.swift */
+				A46F4C60728CD967F2284121, /* LeaseSnapApp/Services/WatermarkRenderer.swift */
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DD36D7A952F284550E47F060 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		423C10B96BFF9B71600996E2 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DC41E17437EB8BEAFEAF23B5,
+				51C2EBE0DB7AAE3CFF3B5217,
+				A6F92297CB109B5C302FDFF9,
+				B9569BFD838350D88742F776,
+				B320D4C0BACF5E3C1D03166E,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ABBD45DAB74DEC0F2408C874 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2B29651C5D60CB44D2936B9D;
+			buildPhases = (
+				8E2EFDB95076DC743E685E80,
+				DD36D7A952F284550E47F060,
+				423C10B96BFF9B71600996E2,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LeaseSnap;
+			productName = LeaseSnap;
+			productReference = 901AB3C04A7B230BC0035145;
+			productType = "com.apple.product-type.application";
+		};
+		D7EAE2860A1D87591ED69E1D = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 1B9DAA1375A387B9D21031EF;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				de,
+				es,
+				fr,
+				Base,
+			);
+			mainGroup = 171D6C198AE40ED4A040BB61;
+			productRefGroup = 27376E0C7D98A85EF39644D5;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				ABBD45DAB74DEC0F2408C874,
+			);
+		};
+		ADBF2A7E925260D30804AD46 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		97EA59459CE2CD2C081B49D2 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C30EBC9344CFB7A1C3F1AB0A = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LeaseSnapApp/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.zhangjie00712.leasesnap;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Debug;
+		};
+		7320F091D944CBFEF9A70ACE = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LeaseSnapApp/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.zhangjie00712.leasesnap;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Release;
+		};
+		1B9DAA1375A387B9D21031EF = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ADBF2A7E925260D30804AD46,
+				97EA59459CE2CD2C081B49D2,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2B29651C5D60CB44D2936B9D = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C30EBC9344CFB7A1C3F1AB0A,
+				7320F091D944CBFEF9A70ACE,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+	};
+	rootObject = D7EAE2860A1D87591ED69E1D;
+}

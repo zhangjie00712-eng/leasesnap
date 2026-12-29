@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "LeaseSnap utilise l'appareil photo pour les photos d'entrée, sortie et compteurs avec calque.";
+"NSPhotoLibraryUsageDescription" = "LeaseSnap accède à votre photothèque pour importer des photos ou choisir votre logo.";
+"NSPhotoLibraryAddUsageDescription" = "LeaseSnap enregistre les images d'état des lieux dans votre photothèque sur demande.";
+"NSLocationWhenInUseUsageDescription" = "LeaseSnap ajoute en option la position GPS et l'adresse sur vos photos de constat.";
