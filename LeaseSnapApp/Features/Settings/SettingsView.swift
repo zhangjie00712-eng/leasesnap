@@ -39,6 +39,15 @@ struct SettingsView: View {
                                 Text(env.isPro ? L10n.tr("settings.proActiveSub") : L10n.tr("settings.upgradeSub"))
                                     .font(.system(size: 13))
                                     .foregroundColor(AppColors.inkSecondary)
+                                if env.isPro && env.dashboardSummary.realPropertiesCount > 0 {
+                                    Text(L10n.format(
+                                        "settings.roiSummaryFormat",
+                                        env.dashboardSummary.realPropertiesCount,
+                                        ReportIntegrityService.formatMoney(env.dashboardSummary.totalProtectedDeposits, currencyCode: env.owner.defaultCurrencyCode)
+                                    ))
+                                    .font(.system(size: 12, weight: .semibold).monospacedDigit())
+                                    .foregroundColor(AppColors.verified)
+                                }
                             }
                             Spacer()
                             if !env.isPro {

@@ -218,3 +218,4 @@
 "rooms.tagScratch" = "Rayure au sol";
 "rooms.tagStain" = "Tache";
 "rooms.tagCleaning" = "Nettoyage requis";
+"settings.roiSummaryFormat" = "%lld biens • %@ de dépôts protégés";

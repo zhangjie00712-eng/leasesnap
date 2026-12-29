@@ -218,3 +218,4 @@
 "rooms.tagScratch" = "Bodenkratzer";
 "rooms.tagStain" = "Fleck";
 "rooms.tagCleaning" = "Reinigung nötig";
+"settings.roiSummaryFormat" = "%lld Objekte • %@ Kaution gesichert";

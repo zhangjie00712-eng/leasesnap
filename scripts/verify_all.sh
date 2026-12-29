@@ -112,13 +112,11 @@ done
 echo "OK: All $SHOT_COUNT screenshot copies verified at 1290x2796"
 
 echo "=== 7. docs/ zero broken-image audit ==="
-CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
-if [ -x "$CHROME" ]; then
-  for page in "docs/index.html" "docs/move-in-inspection-app.html" "docs/wohnungsuebergabeprotokoll-app.html" "docs/etat-des-lieux-app.html"; do
-    dom="$("$CHROME" --headless=new --disable-gpu --no-sandbox --virtual-time-budget=2500 --dump-dom "file://$ROOT/$page" 2>/dev/null)"
-    python3 - "$page" "$dom" "$ROOT/docs" << 'PY'
+for page in "docs/index.html" "docs/move-in-inspection-app.html" "docs/wohnungsuebergabeprotokoll-app.html" "docs/etat-des-lieux-app.html"; do
+  python3 - "$page" "$ROOT/$page" "$ROOT/docs" << 'PY'
 import pathlib, re, sys
-page, dom, docs_root = sys.argv[1], sys.argv[2], pathlib.Path(sys.argv[3])
+page, html_path, docs_root = sys.argv[1], pathlib.Path(sys.argv[2]), pathlib.Path(sys.argv[3])
+dom = html_path.read_text(encoding="utf-8")
 dom_no_js = re.sub(r'<script\b[^>]*>.*?</script>', '', dom, flags=re.S | re.I)
 srcs = re.findall(r'<img[^>]+src="([^"]+)"', dom_no_js)
 assert srcs, f"No images in {page}"
@@ -128,8 +126,7 @@ for s in srcs:
     assert target.exists() and target.stat().st_size > 0, f"Broken image in {page}: {s}"
 print(f"OK: {page} ({len(srcs)} images verified)")
 PY
-  done
-fi
+done
 
 if [ -d "/Applications/Xcode.app" ]; then
   echo "=== 8. swift test + xcodebuild Debug Simulator ==="

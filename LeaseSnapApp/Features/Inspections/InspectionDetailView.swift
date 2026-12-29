@@ -359,11 +359,12 @@ struct InspectionDetailView: View {
                 )
             }
 
-            if room.isPaired,
-               let mIn = env.imageStore.loadImage(filename: room.moveInPhoto?.filename),
-               let mOut = env.imageStore.loadImage(filename: room.moveOutPhoto?.filename) {
+            if room.isPaired {
                 Button {
-                    sliderTarget = SliderTarget(roomTitle: room.title, moveIn: mIn, moveOut: mOut)
+                    if let mIn = env.imageStore.loadImage(filename: room.moveInPhoto?.filename),
+                       let mOut = env.imageStore.loadImage(filename: room.moveOutPhoto?.filename) {
+                        sliderTarget = SliderTarget(roomTitle: room.title, moveIn: mIn, moveOut: mOut)
+                    }
                 } label: {
                     Label(L10n.tr("rooms.compareSlider"), systemImage: "slider.horizontal.below.rectangle")
                         .font(.system(size: 13, weight: .bold))

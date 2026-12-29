@@ -218,3 +218,4 @@
 "rooms.tagScratch" = "Floor Scratch";
 "rooms.tagStain" = "Stain / Mark";
 "rooms.tagCleaning" = "Needs Cleaning";
+"settings.roiSummaryFormat" = "%lld properties • %@ deposits protected";

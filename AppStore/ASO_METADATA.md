@@ -10,7 +10,7 @@ Validated against ASO best practices (`Name ≤ 30`, `Subtitle ≤ 30`, `Keyword
 - **Keywords:** `landlord,tenant,walkthrough,handover,airbnb,checklist,meter,keys,signature,sha256,offline,room,photo`
 - **Promotional Text:** `Stop security deposit disputes. Align Move-In & Move-Out photos offline, log utility meters & keys, capture dual signatures & seal tamper-evident PDFs with SHA-256.`
 - **Description:**
-  Built for independent landlords, renters, and short-term rental hosts who refuse to pay \$50–\$150/month for bloated property management SaaS just to protect a security deposit.
+  Built for independent landlords, renters, and short-term rental hosts who refuse to pay $50–$150/month for bloated property management SaaS just to protect a security deposit.
 
   • Ghost Overlay Move-Out Camera: Overlay your original Move-In photo right inside the live camera so your Move-Out shot matches the exact same angle 12 months later — even in basements with zero cell signal.
   • Room-by-Room Condition & Damage Markup: Rate every room Good / Fair / Damaged / N/A, stamp date/time/GPS automatically, and circle pre-existing scuffs before handing over the keys.
@@ -19,7 +19,7 @@ Validated against ASO best practices (`Name ≤ 30`, `Subtitle ≤ 30`, `Keyword
   • Clean Ad-Free Letter / A4 PDFs: Automatic Letter (US/CA/MX) or A4 (UK/EU) pagination with optional deposit deduction summary and your own logo — zero third-party app ads.
   • 100% Offline & Private: No forced cloud account, no servers of ours. Everything stays securely inside your iPhone with 1-tap JSON backup and Excel-ready deposit CSV export.
 
-  Inspect your first real property completely free with zero ads stamped on your PDF. Upgrade anytime to LeaseSnap Pro (\$29.99/yr with 7-day free trial, \$5.99/mo flexible billing for a single move, or \$49.99 one-time Lifetime Unlock).
+  Inspect your first real property completely free with zero ads stamped on your PDF. Upgrade anytime to LeaseSnap Pro ($29.99/yr with 7-day free trial, $5.99/mo flexible billing for a single move, or $49.99 one-time Lifetime Unlock).
 
 ---
 
@@ -37,7 +37,7 @@ Validated against ASO best practices (`Name ≤ 30`, `Subtitle ≤ 30`, `Keyword
   • Beidseitige Unterschrift & SHA-256-Siegel: Vermieter und Mieter unterschreiben direkt auf dem Display; das werbefreie A4-PDF trägt einen manipulationssicheren SHA-256-Fingerabdruck.
   • 100 % Offline & DSGVO-nah: Kein Konto, kein Cloud-Zwang, alle Fotos bleiben lokal auf Ihrem iPhone.
 
-  Testen Sie 1 echtes Objekt kostenlos & werbefrei. LeaseSnap Pro: 29,99 \$/Jahr (7 Tage gratis), 5,99 \$/Monat oder 49,99 \$ Einmalkauf.
+  Testen Sie 1 echtes Objekt kostenlos & werbefrei. LeaseSnap Pro: 29,99 $/Jahr (7 Tage gratis), 5,99 $/Monat oder 49,99 $ Einmalkauf.
 
 ---
 
@@ -54,7 +54,7 @@ Validated against ASO best practices (`Name ≤ 30`, `Subtitle ≤ 30`, `Keyword
   • Doble Firma y Sello SHA-256: Arrendador e inquilino firman en pantalla. El PDF (Letter/A4, sin anuncios) incluye resumen de depósito y huella digital SHA-256.
   • 100% Offline y Privado: Sin cuenta obligatoria ni servidores externos.
 
-  Prueba 1 propiedad real gratis sin anuncios en tu PDF. LeaseSnap Pro: \$29.99/año (7 días gratis), \$5.99/mes o \$49.99 pago único.
+  Prueba 1 propiedad real gratis sin anuncios en tu PDF. LeaseSnap Pro: $29.99/año (7 días gratis), $5.99/mes o $49.99 pago único.
 
 ---
 
@@ -71,4 +71,4 @@ Validated against ASO best practices (`Name ≤ 30`, `Subtitle ≤ 30`, `Keyword
   • Double Signature & Sceau SHA-256 : Bailleur et locataire signent sur l'écran. PDF A4 propre sans publicité avec calcul de restitution du dépôt.
   • 100 % Hors Ligne & Privé : Aucun compte requis, tout reste localement sur votre iPhone.
 
-  1 bien complet gratuit sans pub sur le PDF. LeaseSnap Pro : 29,99 \$/an (7 jours gratuits), 5,99 \$/mois ou 49,99 \$ achat unique.
+  1 bien complet gratuit sans pub sur le PDF. LeaseSnap Pro : 29,99 $/an (7 jours gratuits), 5,99 $/mois ou 49,99 $ achat unique.
