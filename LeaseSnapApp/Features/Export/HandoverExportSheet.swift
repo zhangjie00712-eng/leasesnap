@@ -40,25 +40,55 @@ struct HandoverExportSheet: View {
                     .fieldCard()
 
                     VStack(spacing: 12) {
-                        Toggle(isOn: $includeMetersAndKeys) {
-                            Text(L10n.tr("export.includeMeters"))
-                                .font(.system(size: 15, weight: .semibold))
+                        Toggle(isOn: Binding(
+                            get: { includeMetersAndKeys },
+                            set: { newValue in
+                                if newValue {
+                                    if inspection.isSample || env.requestProFeature(.utilityMetersAndKeys) {
+                                        includeMetersAndKeys = true
+                                    }
+                                } else {
+                                    includeMetersAndKeys = false
+                                }
+                            }
+                        )) {
+                            toggleLabel(L10n.tr("export.includeMeters"))
                         }
                         .tint(AppColors.accent)
 
                         Divider()
 
-                        Toggle(isOn: $includeDeductions) {
-                            Text(L10n.tr("export.includeDeductions"))
-                                .font(.system(size: 15, weight: .semibold))
+                        Toggle(isOn: Binding(
+                            get: { includeDeductions },
+                            set: { newValue in
+                                if newValue {
+                                    if inspection.isSample || env.requestProFeature(.depositDeductionAndCSV) {
+                                        includeDeductions = true
+                                    }
+                                } else {
+                                    includeDeductions = false
+                                }
+                            }
+                        )) {
+                            toggleLabel(L10n.tr("export.includeDeductions"))
                         }
                         .tint(AppColors.accent)
 
                         Divider()
 
-                        Toggle(isOn: $includeSignatures) {
-                            Text(L10n.tr("export.includeSignatures"))
-                                .font(.system(size: 15, weight: .semibold))
+                        Toggle(isOn: Binding(
+                            get: { includeSignatures },
+                            set: { newValue in
+                                if newValue {
+                                    if inspection.isSample || env.requestProFeature(.dualSignatureAndSeal) {
+                                        includeSignatures = true
+                                    }
+                                } else {
+                                    includeSignatures = false
+                                }
+                            }
+                        )) {
+                            toggleLabel(L10n.tr("export.includeSignatures"))
                         }
                         .tint(AppColors.accent)
                     }
@@ -77,6 +107,19 @@ struct HandoverExportSheet: View {
             .background(AppColors.canvas.ignoresSafeArea())
             .navigationTitle(L10n.tr("export.title"))
             .navigationBarTitleDisplayMode(.inline)
+            .onAppear {
+                let allowPro = env.isPro || inspection.isSample
+                includeMetersAndKeys = allowPro
+                includeDeductions = allowPro
+                includeSignatures = allowPro
+            }
+            .onChange(of: env.isPro) { isPro in
+                if isPro {
+                    includeMetersAndKeys = true
+                    includeDeductions = true
+                    includeSignatures = true
+                }
+            }
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button(L10n.tr("common.done")) { dismiss() }
@@ -84,13 +127,14 @@ struct HandoverExportSheet: View {
             }
             .sheet(isPresented: Binding(get: { previewURL != nil }, set: { if !$0 { previewURL = nil } })) {
                 if let url = previewURL {
-                    let isSample = !env.isPro && inspection.isSample
+                    let showUpsell = !env.isPro
+                    let bannerText = inspection.isSample ? L10n.tr("export.sampleUpsell") : L10n.tr("export.freeRealUpsell")
                     PDFPreviewSheet(
                         pdfURL: url,
                         shareMessage: shareMessage,
                         onShared: { env.recordExportAndMaybePromptReview() },
-                        upsellBannerText: isSample ? L10n.tr("export.sampleUpsell") : nil,
-                        onTapUpgrade: isSample ? {
+                        upsellBannerText: showUpsell ? bannerText : nil,
+                        onTapUpgrade: showUpsell ? {
                             previewURL = nil
                             env.activePaywallTrigger = .dualSignatureAndSeal
                         } : nil
@@ -99,6 +143,25 @@ struct HandoverExportSheet: View {
             }
         }
         .preferredColorScheme(.light)
+    }
+
+    @ViewBuilder
+    private func toggleLabel(_ title: String) -> some View {
+        HStack(spacing: 6) {
+            Text(title)
+                .font(.system(size: 15, weight: .semibold))
+                .foregroundColor(AppColors.ink)
+            if !env.isPro && inspection.isSample {
+                Text(L10n.tr("export.sampleProPreviewHint"))
+                    .font(.system(size: 9.5, weight: .heavy))
+                    .foregroundColor(AppColors.verified)
+                    .padding(.horizontal, 7)
+                    .padding(.vertical, 2)
+                    .background(Capsule().fill(AppColors.verified.opacity(0.14)))
+            } else if !env.isPro {
+                ProBadge()
+            }
+        }
     }
 
     private func generatePDF() {

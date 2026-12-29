@@ -8,7 +8,16 @@ struct OnboardingFlowView: View {
     @State private var selectedRole: OwnerRole = .landlord
     @State private var selectedProperty: PropertyType = .apartment
     @State private var sliderPosition: Double = 0.5
+    @State private var propertyPreviewName: String = ""
+    @State private var depositPreviewText: String = ""
     @State private var selectedProductID: String = StoreKitManager.annualID
+
+    private var parsedDeposit: Decimal {
+        guard let val = ReportIntegrityService.parseLocalizedDecimal(depositPreviewText), val > 0 else {
+            return 0
+        }
+        return ReportIntegrityService.roundedCurrency(val)
+    }
 
     private var annualPrice: String {
         env.storeKit.displayPrice(for: StoreKitManager.annualID, fallback: "$29.99")
@@ -231,7 +240,11 @@ struct OnboardingFlowView: View {
     }
 
     private var sealPreviewStep: some View {
-        VStack(spacing: 18) {
+        let trimmedAddress = propertyPreviewName.trimmingCharacters(in: .whitespacesAndNewlines)
+        let displayAddress = trimmedAddress.isEmpty ? "Apt 4B · Oak Ave" : trimmedAddress
+        let displayDeposit = parsedDeposit > 0 ? parsedDeposit : Decimal(2400)
+
+        return VStack(spacing: 16) {
             VStack(spacing: 8) {
                 Text(L10n.tr("onboarding.s3Title"))
                     .font(.system(size: 26, weight: .heavy))
@@ -244,11 +257,17 @@ struct OnboardingFlowView: View {
             }
             .padding(.top, 8)
 
-            VStack(alignment: .leading, spacing: 12) {
+            VStack(alignment: .leading, spacing: 11) {
                 HStack {
-                    Text(verbatim: "LS-2026-0001")
-                        .font(.system(size: 13, weight: .bold).monospacedDigit())
-                        .foregroundColor(AppColors.accent)
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(displayAddress)
+                            .font(.system(size: 16, weight: .bold))
+                            .foregroundColor(AppColors.ink)
+                            .lineLimit(1)
+                        Text(verbatim: "LS-2026-0001")
+                            .font(.system(size: 12, weight: .bold).monospacedDigit())
+                            .foregroundColor(AppColors.accent)
+                    }
                     Spacer()
                     Label("SHA-256 SEAL", systemImage: "lock.shield.fill")
                         .font(.system(size: 10.5, weight: .heavy))
@@ -257,6 +276,15 @@ struct OnboardingFlowView: View {
                         .background(Capsule().fill(AppColors.verified.opacity(0.12)))
                 }
                 Divider()
+                HStack {
+                    Text(L10n.tr("dashboard.depositsProtected"))
+                        .font(.system(size: 12.5, weight: .semibold))
+                        .foregroundColor(AppColors.inkSecondary)
+                    Spacer()
+                    Text(ReportIntegrityService.formatMoney(displayDeposit, currencyCode: env.owner.defaultCurrencyCode))
+                        .font(.system(size: 16, weight: .heavy).monospacedDigit())
+                        .foregroundColor(AppColors.accent)
+                }
                 HStack(spacing: 12) {
                     Label(L10n.tr("meter.electricity"), systemImage: "bolt.fill")
                     Spacer()
@@ -273,7 +301,19 @@ struct OnboardingFlowView: View {
                     Text(verbatim: "✓ ✓").font(.system(size: 13, weight: .heavy)).foregroundColor(AppColors.verified)
                 }.font(.system(size: 13))
             }
-            .fieldCard(padding: 18)
+            .fieldCard(padding: 16)
+
+            VStack(spacing: 10) {
+                TextField(L10n.tr("onboarding.previewAddressPlaceholder"), text: $propertyPreviewName)
+                    .padding(13)
+                    .background(RoundedRectangle(cornerRadius: 12).fill(Color.white))
+                    .overlay(RoundedRectangle(cornerRadius: 12).stroke(AppColors.border, lineWidth: 1))
+                TextField(L10n.tr("onboarding.previewDepositPlaceholder"), text: $depositPreviewText)
+                    .keyboardType(.decimalPad)
+                    .padding(13)
+                    .background(RoundedRectangle(cornerRadius: 12).fill(Color.white))
+                    .overlay(RoundedRectangle(cornerRadius: 12).stroke(AppColors.border, lineWidth: 1))
+            }
 
             Button {
                 withAnimation { step = 3 }
@@ -283,21 +323,39 @@ struct OnboardingFlowView: View {
     }
 
     private var paywallStep: some View {
-        VStack(spacing: 16) {
+        let roiText: String = {
+            if parsedDeposit > 0 {
+                let formatted = ReportIntegrityService.formatMoney(parsedDeposit, currencyCode: env.owner.defaultCurrencyCode)
+                return L10n.format("paywall.dynamicRoiFormat", formatted, annualMonthlyEquiv)
+            }
+            return L10n.tr("paywall.roiLine")
+        }()
+
+        return VStack(spacing: 16) {
             VStack(spacing: 8) {
                 Text(L10n.tr("onboarding.s4Title"))
                     .font(.system(size: 24, weight: .heavy))
                     .foregroundColor(AppColors.ink)
                     .multilineTextAlignment(.center)
-                Text(L10n.tr("paywall.roiLine"))
+                Text(roiText)
                     .font(.system(size: 13, weight: .semibold))
                     .foregroundColor(AppColors.verified)
+                    .multilineTextAlignment(.center)
                     .padding(.horizontal, 12).padding(.vertical, 5)
                     .background(Capsule().fill(AppColors.verified.opacity(0.12)))
             }
 
             VStack(spacing: 10) {
-                planButton(StoreKitManager.annualID, L10n.tr("paywall.planAnnual"), L10n.format("paywall.planAnnualEquivFormat", annualMonthlyEquiv), annualPrice, L10n.tr("paywall.perYear"), L10n.tr("paywall.bestValue"))
+                planButton(
+                    StoreKitManager.annualID,
+                    L10n.tr("paywall.planAnnual"),
+                    env.storeKit.isEligibleForAnnualTrial
+                        ? L10n.format("paywall.planAnnualEquivFormat", annualMonthlyEquiv)
+                        : L10n.format("paywall.planAnnualEquivNoTrialFormat", annualMonthlyEquiv),
+                    annualPrice,
+                    L10n.tr("paywall.perYear"),
+                    L10n.tr("paywall.bestValue")
+                )
                 planButton(StoreKitManager.lifetimeID, L10n.tr("paywall.planLifetime"), L10n.tr("paywall.planLifetimeSub"), env.storeKit.displayPrice(for: StoreKitManager.lifetimeID, fallback: "$49.99"), L10n.tr("paywall.oneTime"), L10n.tr("paywall.noSubscription"))
                 planButton(StoreKitManager.monthlyID, L10n.tr("paywall.planMonthly"), L10n.tr("paywall.planMonthlySub"), env.storeKit.displayPrice(for: StoreKitManager.monthlyID, fallback: "$5.99"), L10n.tr("paywall.perMonth"), nil)
             }
@@ -328,6 +386,15 @@ struct OnboardingFlowView: View {
             }
             .buttonStyle(FieldPrimaryButtonStyle())
             .disabled(env.storeKit.isPurchasing)
+
+            HStack(spacing: 5) {
+                Image(systemName: "checkmark.shield.fill")
+                    .font(.system(size: 11.5))
+                    .foregroundColor(AppColors.verified)
+                Text(L10n.tr("paywall.cancelAnytime"))
+                    .font(.system(size: 12, weight: .medium))
+                    .foregroundColor(AppColors.inkSecondary)
+            }
 
             Button { finish(trySample: true) } label: {
                 Text(L10n.tr("onboarding.startFree"))

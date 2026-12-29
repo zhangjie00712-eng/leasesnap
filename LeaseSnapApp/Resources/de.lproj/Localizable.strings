@@ -206,3 +206,15 @@
 "settings.termsOfUse" = "Nutzungsbedingungen (EULA)";
 "settings.rateApp" = "LeaseSnap bewerten";
 "settings.version" = "Version";
+"export.sampleProPreviewHint" = "MUSTER-VORSCHAU";
+"export.freeRealUpsell" = "Unterschriften, Zähler & SHA-256-Siegel — 7 Tage gratis";
+"onboarding.previewAddressPlaceholder" = "Objekt / Wohnung (optional, z. B. Whg. 4)";
+"onboarding.previewDepositPlaceholder" = "Kaution in €/$ (optional, z. B. 2400)";
+"paywall.dynamicRoiFormat" = "Schützen Sie %@ Kaution für %@/Monat";
+"paywall.planAnnualEquivNoTrialFormat" = "Nur %@/Monat • Jährliche Abrechnung";
+"rooms.markAllGood" = "Alle OK";
+"rooms.tagClean" = "Sauber & intakt";
+"rooms.tagScuff" = "Wandschramme";
+"rooms.tagScratch" = "Bodenkratzer";
+"rooms.tagStain" = "Fleck";
+"rooms.tagCleaning" = "Reinigung nötig";

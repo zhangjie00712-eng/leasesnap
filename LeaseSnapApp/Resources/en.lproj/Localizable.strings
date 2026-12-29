@@ -206,3 +206,15 @@
 "settings.termsOfUse" = "Terms of Use (EULA)";
 "settings.rateApp" = "Rate LeaseSnap";
 "settings.version" = "Version";
+"export.sampleProPreviewHint" = "SAMPLE PREVIEW";
+"export.freeRealUpsell" = "Add dual signatures, meters & SHA-256 seal — 7 days free";
+"onboarding.previewAddressPlaceholder" = "Property or unit (optional, e.g. Apt 4B)";
+"onboarding.previewDepositPlaceholder" = "Security deposit amount (optional, e.g. 2400)";
+"paywall.dynamicRoiFormat" = "Protect your %@ deposit for %@/mo";
+"paywall.planAnnualEquivNoTrialFormat" = "Just %@/mo • Billed annually";
+"rooms.markAllGood" = "All Good";
+"rooms.tagClean" = "Clean & Intact";
+"rooms.tagScuff" = "Wall Scuff";
+"rooms.tagScratch" = "Floor Scratch";
+"rooms.tagStain" = "Stain / Mark";
+"rooms.tagCleaning" = "Needs Cleaning";

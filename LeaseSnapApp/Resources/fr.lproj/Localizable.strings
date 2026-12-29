@@ -206,3 +206,15 @@
 "settings.termsOfUse" = "Conditions (EULA)";
 "settings.rateApp" = "Noter LeaseSnap";
 "settings.version" = "Version";
+"export.sampleProPreviewHint" = "APERÇU EXEMPLE";
+"export.freeRealUpsell" = "Ajoutez signatures, compteurs & sceau SHA-256 — 7 j gratuits";
+"onboarding.previewAddressPlaceholder" = "Logement (optionnel, ex. Appt 4B)";
+"onboarding.previewDepositPlaceholder" = "Montant du dépôt (optionnel, ex. 2400)";
+"paywall.dynamicRoiFormat" = "Protégez %@ de dépôt pour %@/mois";
+"paywall.planAnnualEquivNoTrialFormat" = "Seulement %@/mois • Facturé à l'année";
+"rooms.markAllGood" = "Tout OK";
+"rooms.tagClean" = "Propre & intact";
+"rooms.tagScuff" = "Trace au mur";
+"rooms.tagScratch" = "Rayure au sol";
+"rooms.tagStain" = "Tache";
+"rooms.tagCleaning" = "Nettoyage requis";

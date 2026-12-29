@@ -259,6 +259,29 @@ struct InspectionDetailView: View {
 
     @ViewBuilder
     private func roomsContent(_ current: Inspection) -> some View {
+        HStack {
+            Text(L10n.format("inspections.roomsCountFormat", current.rooms.count))
+                .font(.system(size: 13, weight: .bold))
+                .foregroundColor(AppColors.inkSecondary)
+            Spacer()
+            Button {
+                Haptics.selection()
+                var copy = current
+                for idx in copy.rooms.indices {
+                    copy.rooms[idx].condition = .good
+                }
+                save(copy)
+            } label: {
+                Label(L10n.tr("rooms.markAllGood"), systemImage: "checkmark.circle.fill")
+                    .font(.system(size: 12.5, weight: .bold))
+                    .foregroundColor(AppColors.verified)
+                    .padding(.horizontal, 11)
+                    .padding(.vertical, 6)
+                    .background(Capsule().fill(AppColors.verified.opacity(0.12)))
+            }
+            .buttonStyle(.plain)
+        }
+
         if current.missingMoveOutCount > 0,
            let pending = current.rooms.first(where: { $0.moveInPhoto != nil && $0.moveOutPhoto == nil }) {
             Button {
@@ -351,6 +374,26 @@ struct InspectionDetailView: View {
                 }
             }
 
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 6) {
+                    defectTagPill(L10n.tr("rooms.tagClean"), tint: AppColors.verified) {
+                        applyQuickTag(roomID: room.id, tag: L10n.tr("rooms.tagClean"), targetCondition: .good, current: current)
+                    }
+                    defectTagPill(L10n.tr("rooms.tagScuff"), tint: AppColors.fair) {
+                        applyQuickTag(roomID: room.id, tag: L10n.tr("rooms.tagScuff"), targetCondition: .fair, onlyUpgradeCondition: true, current: current)
+                    }
+                    defectTagPill(L10n.tr("rooms.tagScratch"), tint: AppColors.alert) {
+                        applyQuickTag(roomID: room.id, tag: L10n.tr("rooms.tagScratch"), targetCondition: .damaged, current: current)
+                    }
+                    defectTagPill(L10n.tr("rooms.tagStain"), tint: AppColors.fair) {
+                        applyQuickTag(roomID: room.id, tag: L10n.tr("rooms.tagStain"), targetCondition: .fair, onlyUpgradeCondition: true, current: current)
+                    }
+                    defectTagPill(L10n.tr("rooms.tagCleaning"), tint: AppColors.accent) {
+                        applyQuickTag(roomID: room.id, tag: L10n.tr("rooms.tagCleaning"), targetCondition: .fair, onlyUpgradeCondition: true, current: current)
+                    }
+                }
+            }
+
             TextField(
                 L10n.tr("rooms.notesPlaceholder"),
                 text: Binding(
@@ -369,6 +412,45 @@ struct InspectionDetailView: View {
             .background(RoundedRectangle(cornerRadius: 10).fill(AppColors.canvas))
         }
         .fieldCard()
+    }
+
+    private func defectTagPill(_ title: String, tint: Color, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Text(title)
+                .font(.system(size: 11.5, weight: .bold))
+                .foregroundColor(tint)
+                .padding(.horizontal, 10)
+                .padding(.vertical, 5)
+                .background(Capsule().fill(tint.opacity(0.11)))
+                .overlay(Capsule().stroke(tint.opacity(0.32), lineWidth: 1))
+        }
+        .buttonStyle(.plain)
+    }
+
+    private func applyQuickTag(
+        roomID: UUID,
+        tag: String,
+        targetCondition: ConditionRating,
+        onlyUpgradeCondition: Bool = false,
+        current: Inspection
+    ) {
+        Haptics.selection()
+        var copy = current
+        guard let i = copy.rooms.firstIndex(where: { $0.id == roomID }) else { return }
+        if onlyUpgradeCondition {
+            if copy.rooms[i].condition == .good || copy.rooms[i].condition == .notApplicable {
+                copy.rooms[i].condition = targetCondition
+            }
+        } else {
+            copy.rooms[i].condition = targetCondition
+        }
+        let existing = copy.rooms[i].notes.trimmingCharacters(in: .whitespacesAndNewlines)
+        if existing.isEmpty {
+            copy.rooms[i].notes = tag
+        } else if !existing.localizedCaseInsensitiveContains(tag) {
+            copy.rooms[i].notes = "\(existing), \(tag)"
+        }
+        save(copy)
     }
 
     private func photoSlot(
