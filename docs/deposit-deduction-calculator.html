@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="apple-itunes-app" content="app-id=6853953117" />
+  <title>Free Security Deposit Deduction &amp; Depreciation Calculator — LeaseSnap</title>
+  <meta name="description" content="Calculate fair security deposit refunds and prorated useful-life depreciation for carpet (5–7 yrs) and interior paint (3–5 yrs). 100% free, private, print-ready summary." />
+  <link rel="canonical" href="https://zhangjie00712-eng.github.io/leasesnap/deposit-deduction-calculator.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://zhangjie00712-eng.github.io/leasesnap/deposit-deduction-calculator.html" />
+  <meta property="og:title" content="Free Security Deposit Deduction & Prorated Depreciation Calculator" />
+  <meta property="og:description" content="Don't overpay for old carpet or paint. Estimate fair move-out deductions and print your itemized summary in seconds." />
+  <meta property="og:image" content="https://zhangjie00712-eng.github.io/leasesnap/assets/screenshots/en/01.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Security Deposit Deduction & Depreciation Calculator",
+    "url": "https://zhangjie00712-eng.github.io/leasesnap/deposit-deduction-calculator.html",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Any browser",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "description": "Free interactive calculator for prorated security deposit deductions covering carpet, paint, and itemized move-out repairs."
+  }
+  </script>
+  <style>
+    :root { --bg:#F6F7F9; --ink:#0F172A; --muted:#475569; --border:#E2E8F0; --teal:#0F766E; }
+    * { box-sizing:border-box; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); margin:0; line-height:1.55; }
+    .wrap { max-width:920px; margin:0 auto; padding:28px 18px 64px; }
+    .top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:22px; }
+    .brand { font-weight:900; font-size:20px; color:var(--ink); text-decoration:none; }
+    .btn { display:inline-block; background:linear-gradient(135deg,#0D9488,#0F766E); color:#fff; padding:12px 20px; border-radius:11px; font-weight:800; text-decoration:none; border:0; cursor:pointer; font-size:14.5px; }
+    .btn-dark { background:#0F172A; }
+    .card { background:#fff; border:1px solid var(--border); border-radius:16px; padding:22px; margin-bottom:18px; }
+    .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .row { display:grid; grid-template-columns:2fr .9fr .8fr .8fr auto; gap:8px; margin-bottom:8px; align-items:center; }
+    label { display:block; font-size:12.5px; font-weight:700; color:#334155; margin-bottom:4px; }
+    input { width:100%; padding:10px 11px; border:1px solid #CBD5E1; border-radius:10px; font-size:14px; }
+    .result-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:14px; }
+    .stat { background:#F0FDFA; border:1px solid #99F6E4; border-radius:13px; padding:14px; text-align:center; }
+    .stat .val { font-size:24px; font-weight:900; color:var(--teal); }
+    .stat .lbl { font-size:12px; color:#115E59; font-weight:700; }
+    .cta-strip { background:#0F172A; color:#fff; border-radius:16px; padding:22px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px; }
+    @media(max-width:680px){ .grid2,.result-grid{grid-template-columns:1fr;} .row{grid-template-columns:1.5fr .8fr .7fr .7fr auto;} }
+    @media print { .no-print { display:none !important; } body{background:#fff;} }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top no-print">
+      <a class="brand" href="index.html">← LeaseSnap</a>
+      <a class="btn" href="https://apps.apple.com/app/id6853953117" rel="noopener">Get LeaseSnap iOS App</a>
+    </div>
+
+    <h1 style="font-size:clamp(26px,3.8vw,38px);margin:0 0 8px;font-weight:900;">Security Deposit Deduction &amp; Depreciation Calculator</h1>
+    <p style="color:var(--muted);margin:0 0 18px;">Landlords generally <strong>cannot charge brand-new replacement cost</strong> for aged carpet or paint. Use prorated useful life to estimate a fair refund — 100% private in your browser.</p>
+
+    <div class="card">
+      <div class="grid2">
+        <div><label>Security Deposit Held ($)</label><input id="dep" type="number" value="1800" min="0" oninput="calc()" /></div>
+        <div><label>Property Address / Reference</label><input id="addr" value="Apt 4B — Move-Out Estimate" /></div>
+      </div>
+
+      <div style="margin-top:16px;">
+        <div class="row" style="font-size:11.5px;font-weight:800;color:#64748B;">
+          <span>Item (e.g., Carpet, Paint, Cleaning)</span><span>Replace ($)</span><span>Age (yrs)</span><span>Life (yrs)</span><span></span>
+        </div>
+        <div id="items"></div>
+        <div class="no-print" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;">
+          <button class="btn btn-dark" type="button" onclick="addRow()">+ Add Deduction Item</button>
+          <button class="btn" type="button" onclick="window.print()">Print Summary PDF</button>
+        </div>
+      </div>
+
+      <div class="result-grid">
+        <div class="stat"><div class="lbl">Raw Replacement Total</div><div class="val" id="rRaw" style="color:#475569;">$0.00</div></div>
+        <div class="stat"><div class="lbl">Fair Prorated Deductions</div><div class="val" id="rFair" style="color:#B45309;">$0.00</div></div>
+        <div class="stat"><div class="lbl">Estimated Refund Due</div><div class="val" id="rRefund">$0.00</div></div>
+      </div>
+      <p style="font-size:12px;color:#64748B;margin-top:12px;">Rule-of-thumb reference only (not legal advice): interior paint typically has a 3–5 yr useful life; standard rental carpet 5–7 yrs. Set Age = 0 and Life = 1 for non-depreciated items (e.g., deep cleaning or missing keys).</p>
+    </div>
+
+    <div class="cta-strip no-print">
+      <div>
+        <div style="font-weight:900;font-size:18px;">Numbers mean nothing without timestamped Move-In vs Move-Out proof</div>
+        <div style="color:#CBD5E1;font-size:14px;">Lock matched Ghost Overlay photos, utility meters, dual signatures &amp; SHA-256 PDFs offline — 1 property free.</div>
+      </div>
+      <a class="btn" href="https://apps.apple.com/app/id6853953117" rel="noopener">Download LeaseSnap →</a>
+    </div>
+  </div>
+
+  <script>
+    let rows = [
+      { name: "Living Room Carpet Stain", cost: 900, age: 4, life: 7 },
+      { name: "Bedroom Wall Repaint", cost: 400, age: 2, life: 4 },
+      { name: "Missing Mailbox Key", cost: 35, age: 0, life: 1 }
+    ];
+    function esc(s) { return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+    function draw() {
+      document.getElementById('items').innerHTML = rows.map((r, i) => `
+        <div class="row">
+          <input value="${esc(r.name)}" oninput="rows[${i}].name=this.value" />
+          <input type="number" min="0" value="${r.cost}" oninput="rows[${i}].cost=parseFloat(this.value)||0;calc()" />
+          <input type="number" min="0" step="0.5" value="${r.age}" oninput="rows[${i}].age=parseFloat(this.value)||0;calc()" />
+          <input type="number" min="0.5" step="0.5" value="${r.life}" oninput="rows[${i}].life=parseFloat(this.value)||1;calc()" />
+          <button class="no-print" type="button" onclick="rows.splice(${i},1);draw();calc()" style="border:1px solid #CBD5E1;background:#fff;border-radius:8px;padding:8px 10px;cursor:pointer;">✕</button>
+        </div>
+      `).join('');
+    }
+    function addRow() { rows.push({ name: "New Item", cost: 100, age: 0, life: 1 }); draw(); calc(); }
+    function calc() {
+      const dep = parseFloat(document.getElementById('dep').value) || 0;
+      let raw = 0, fair = 0;
+      for (const r of rows) {
+        const c = Math.max(0, r.cost || 0);
+        const life = Math.max(0.5, r.life || 1);
+        const age = Math.max(0, r.age || 0);
+        const remainingRatio = Math.max(0, (life - age) / life);
+        raw += c;
+        fair += (age === 0) ? c : c * remainingRatio;
+      }
+      const refund = dep - fair;
+      document.getElementById('rRaw').textContent = `$${raw.toFixed(2)}`;
+      document.getElementById('rFair').textContent = `$${fair.toFixed(2)}`;
+      document.getElementById('rRefund').textContent = (refund < 0 ? '-' : '') + `$${Math.abs(refund).toFixed(2)}`;
+    }
+    draw(); calc();
+  </script>
+</body>
+</html>
