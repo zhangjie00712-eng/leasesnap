@@ -1,11 +1,117 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Offline Move-In & Move-Out Inspection App for Landlords & Renters — LeaseSnap</title>
-<meta name="description" content="Replace $99/mo property SaaS with a 100% offline iPhone inspection app. Ghost Overlay alignment, meters, keys, dual signatures & SHA-256 PDF reports." />
-<style>body{font-family:-apple-system,sans-serif;max-width:780px;margin:0 auto;padding:32px 20px;line-height:1.6;color:#0F172A;background:#F6F7F9} .card{background:#fff;border:1px solid #E2E8F0;border-radius:16px;padding:24px;margin:18px 0} a{color:#0F766E;font-weight:700} img{max-width:100%;border-radius:12px}</style>
-</head><body>
-<a href="index.html">← Back to LeaseSnap</a>
-<h1 style="margin:14px 0;">Move-In &amp; Move-Out Inspection App Without Monthly SaaS</h1>
-<div class="card"><p>Independent landlords and renters hate paying $50–$150/month for software they only use once or twice a year — and cloud apps still fail in basements without signal.</p>
-<img src="assets/demo_floor_movein.jpg" alt="Floor inspection scuff proof" style="margin:14px 0;" />
-<ul><li><strong>Ghost Overlay Camera:</strong> match exact Move-In angles at Move-Out</li><li><strong>Utility Meters &amp; Keys:</strong> electricity, water, gas, heating + key count</li><li><strong>Dual Signatures + SHA-256 Seal:</strong> tamper-evident Letter/A4 PDF</li><li><strong>Pay Once Option:</strong> 1 full property free, $29.99/yr or $49.99 lifetime</li></ul></div>
-</body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="apple-itunes-app" content="app-id=6853953117" />
+  <title>Offline Move-In &amp; Move-Out Inspection App (No Monthly SaaS) — LeaseSnap</title>
+  <meta name="description" content="Replace $50–$150/month property management software with a 100% offline iPhone inspection app. Ghost Overlay camera alignment, utility meters, key checklists, dual signatures & SHA-256 PDF reports." />
+  <link rel="canonical" href="https://zhangjie00712-eng.github.io/leasesnap/move-in-inspection-app.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Offline Move-In & Move-Out Inspection App — LeaseSnap" />
+  <meta property="og:description" content="Protect security deposits with aligned Move-In / Move-Out photos, meters, keys, dual signatures & SHA-256 PDFs. 1 property free." />
+  <meta property="og:url" content="https://zhangjie00712-eng.github.io/leasesnap/move-in-inspection-app.html" />
+  <meta property="og:image" content="https://zhangjie00712-eng.github.io/leasesnap/assets/screenshots/en/01.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How is LeaseSnap different from zInspector or HappyCo?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Those platforms target large property-management teams with cloud subscriptions. LeaseSnap runs 100% offline on iPhone with no login, includes 1 complete property free, and offers a $49.99 one-time lifetime unlock or $29.99/yr." }
+      },
+      {
+        "@type": "Question",
+        "name": "Can both renters and landlords use the same PDF?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Both parties can sign directly on screen at handover. The exported US Letter or A4 PDF includes room photos, red-circle defect markups, utility meters, key counts, deposit math, and a SHA-256 integrity hash." }
+      },
+      {
+        "@type": "Question",
+        "name": "Does it work without internet in basements or parking garages?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. All photos, signatures, and PDF rendering run locally on your iPhone with zero cellular connection required." }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#F6F7F9; --ink:#0F172A; --muted:#475569; --border:#E2E8F0; --teal:#0F766E; --soft:#F0FDFA; }
+    * { box-sizing:border-box; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; max-width:860px; margin:0 auto; padding:32px 20px 64px; line-height:1.6; color:var(--ink); background:var(--bg); }
+    .top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:28px; }
+    .brand { color:var(--ink); font-weight:900; font-size:19px; text-decoration:none; }
+    .btn { display:inline-block; background:linear-gradient(135deg,#0D9488,#0F766E); color:#fff; padding:13px 22px; border-radius:12px; font-weight:800; text-decoration:none; font-size:15px; }
+    .btn-dark { background:#0F172A; }
+    .card { background:#fff; border:1px solid var(--border); border-radius:18px; padding:26px; margin:20px 0; }
+    h1 { font-size:clamp(28px,4vw,42px); line-height:1.12; margin:0 0 12px; font-weight:900; }
+    h2 { margin-top:0; font-size:22px; }
+    .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:14px; }
+    .grid2 img { width:100%; border-radius:12px; border:1px solid var(--border); }
+    table { width:100%; border-collapse:collapse; margin-top:10px; font-size:14.5px; }
+    th, td { padding:12px; border-bottom:1px solid var(--border); text-align:left; }
+    th { background:#0F172A; color:#fff; font-size:13px; }
+    .win { color:#0F766E; font-weight:800; }
+    li { margin-bottom:8px; color:#334155; }
+    @media(max-width:640px){ .grid2{grid-template-columns:1fr;} }
+  </style>
+</head>
+<body>
+  <div class="top">
+    <a class="brand" href="index.html">← LeaseSnap</a>
+    <a class="btn" href="https://apps.apple.com/app/id6853953117" rel="noopener">Download on App Store</a>
+  </div>
+
+  <h1>Move-In &amp; Move-Out Inspection App Without Monthly SaaS</h1>
+  <p style="font-size:18px;color:var(--muted);">Independent landlords, property managers, and renters shouldn't pay <strong>$50–$150/month</strong> for software used a few times a year — and cloud inspection apps still stall in basements and rural rentals with zero signal.</p>
+  <p style="display:flex;gap:12px;flex-wrap:wrap;">
+    <a class="btn" href="https://apps.apple.com/app/id6853953117" rel="noopener">Download Free (1 Full Property) →</a>
+    <a class="btn btn-dark" href="airbnb-damage-claim-proof.html">Airbnb AirCover Guide</a>
+  </p>
+
+  <div class="card">
+    <h2>Built to Win Deposit Disputes in Minutes</h2>
+    <ul>
+      <li><strong>Ghost Overlay Camera:</strong> Overlay your original Move-In photo inside the live camera so Move-Out matches the exact same angle 12 months later.</li>
+      <li><strong>Defect Markup &amp; Quick Notes:</strong> Circle pre-existing scuffs, chipped tile, or stains with 1-tap <em>All Good</em> and quick defect tags.</li>
+      <li><strong>Utility Meters &amp; Key Handover:</strong> Photo-verify electric, water, gas, and heating meters alongside exact key counts.</li>
+      <li><strong>Deposit Deduction Math:</strong> Log agreed repair items for an instant estimated refund summary right inside the PDF.</li>
+      <li><strong>Dual Signatures &amp; SHA-256 Seal:</strong> Both landlord and tenant sign on screen. Every US Letter or A4 PDF carries a tamper-evident SHA-256 integrity hash with zero app ads.</li>
+    </ul>
+    <div class="grid2">
+      <img src="assets/demo_floor_movein.jpg" alt="Floor condition move-in baseline photo" />
+      <img src="assets/demo_kitchen_moveout.jpg" alt="Kitchen move-out comparison photo" />
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>LeaseSnap vs Cloud Property SaaS</h2>
+    <table>
+      <thead><tr><th>Feature</th><th>LeaseSnap</th><th>Enterprise SaaS / Paper PDF</th></tr></thead>
+      <tbody>
+        <tr><td>Pricing Model</td><td class="win">$49.99 Lifetime or $29.99/yr</td><td>$50–$150/mo (per-unit seats)</td></tr>
+        <tr><td>100% Offline (Basements &amp; Garages)</td><td class="win">✓ Native Local Storage</td><td>Cloud login / sync errors</td></tr>
+        <tr><td>Ghost Overlay Side-by-Side Alignment</td><td class="win">✓ Built-In</td><td>Manual camera roll</td></tr>
+        <tr><td>SHA-256 Integrity Hash on PDF</td><td class="win">✓ Included</td><td>Rare / none on paper</td></tr>
+        <tr><td>Free Tier (Clean PDF, No App Ads)</td><td class="win">✓ 1 Complete Property</td><td>Watermarked or card required</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>Frequently Asked Questions</h2>
+    <p><strong>Does it work for tenants protecting their own deposit?</strong><br/>Yes — tenants use the free property slot to record Move-In condition on day one, email the signed PDF to the landlord immediately, and retake matching Move-Out shots a year later.</p>
+    <p><strong>What languages and paper sizes are supported?</strong><br/>English, German (<em>Wohnungsübergabeprotokoll</em>), Spanish, and French (<em>État des lieux</em>), with automatic US Letter and DIN A4 formatting.</p>
+  </div>
+
+  <div class="card" style="text-align:center;">
+    <h2>Protect Your Next Handover</h2>
+    <p style="color:var(--muted);">1 complete property free · $29.99/yr (7-day trial) · $49.99 one-time lifetime · $5.99/mo</p>
+    <a class="btn" href="https://apps.apple.com/app/id6853953117" rel="noopener">Download LeaseSnap on App Store →</a>
+  </div>
+
+  <p style="text-align:center;font-size:13.5px;color:var(--muted);margin-top:28px;">
+    <a href="index.html" style="color:var(--teal);">Home</a> · <a href="airbnb-damage-claim-proof.html" style="color:var(--teal);">Airbnb Guide</a> · <a href="wohnungsuebergabeprotokoll-app.html" style="color:var(--teal);">Deutsch</a> · <a href="etat-des-lieux-app.html" style="color:var(--teal);">Français</a> · <a href="acta-entrega-vivienda-app.html" style="color:var(--teal);">Español</a> · <a href="privacy.html" style="color:var(--teal);">Privacy</a>
+  </p>
+</body>
+</html>

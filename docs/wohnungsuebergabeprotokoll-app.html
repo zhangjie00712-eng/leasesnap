@@ -1,11 +1,107 @@
-<!DOCTYPE html><html lang="de"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Wohnungsübergabeprotokoll App ohne Abo-Zwang — LeaseSnap</title>
-<meta name="description" content="100 % offline & DSGVO-nah: Einzugs- und Auszugsfotos exakt ausrichten, Zählerstände (Strom/Wasser/Gas), Schlüssel, Doppel-Unterschrift & A4-PDF mit SHA-256-Siegel." />
-<style>body{font-family:-apple-system,sans-serif;max-width:780px;margin:0 auto;padding:32px 20px;line-height:1.6;color:#0F172A;background:#F6F7F9} .card{background:#fff;border:1px solid #E2E8F0;border-radius:16px;padding:24px;margin:18px 0} a{color:#0F766E;font-weight:700} img{max-width:100%;border-radius:12px}</style>
-</head><body>
-<a href="index.html">← Zurück zu LeaseSnap</a>
-<h1 style="margin:14px 0;">Wohnungsübergabeprotokoll als App – 100 % Offline &amp; A4-PDF</h1>
-<div class="card"><p>Schluss mit teuren Immobilien-Abos für private Vermieter und Mieter. LeaseSnap erstellt rechtssichere Übergabeprotokolle direkt auf dem iPhone – auch im Keller ohne Empfang.</p>
-<img src="assets/demo_meter.jpg" alt="Stromzähler Nachweis" style="margin:14px 0;" />
-<ul><li>Überlagerungs-Kamera für identische Ein-/Auszugswinkel</li><li>Zählerstände (Strom, Wasser, Gas, Heizung) inkl. Foto</li><li>Schlüsselanzahl &amp; beidseitige Unterschrift auf dem Display</li><li>Werbefreies A4-PDF mit SHA-256-Fingerabdruck</li></ul></div>
-</body></html>
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="apple-itunes-app" content="app-id=6853953117" />
+  <title>Wohnungsübergabeprotokoll App (PDF, Offline, DSGVO-nah) — LeaseSnap</title>
+  <meta name="description" content="Rechtssicheres Wohnungsübergabeprotokoll als DIN-A4-PDF direkt auf dem iPhone: Vorher/Nachher-Fotos mit Ghost-Overlay, Strom/Wasser/Gas-Zählerstände, Schlüsselübergabe, zwei Unterschriften & SHA-256-Siegel — 100 % offline." />
+  <link rel="canonical" href="https://zhangjie00712-eng.github.io/leasesnap/wohnungsuebergabeprotokoll-app.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Wohnungsübergabeprotokoll App (PDF & Offline) — LeaseSnap" />
+  <meta property="og:description" content="Kaution schützen ohne Cloud-Zwang: Zählerstände, Schlüssel, Mängel-Fotos, Doppel-Unterschrift und DIN-A4-PDF mit SHA-256-Fingerabdruck." />
+  <meta property="og:url" content="https://zhangjie00712-eng.github.io/leasesnap/wohnungsuebergabeprotokoll-app.html" />
+  <meta property="og:image" content="https://zhangjie00712-eng.github.io/leasesnap/assets/screenshots/de/01.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Funktioniert das Wohnungsübergabeprotokoll ohne Internet im Keller?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Ja. Alle Fotos, Zählerstände, Unterschriften und das fertige DIN-A4-PDF werden zu 100 % lokal auf Ihrem iPhone gespeichert — ganz ohne Konto oder Cloud." }
+      },
+      {
+        "@type": "Question",
+        "name": "Gibt es eine Einmalzahlung ohne Zwangsabo?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Ja. Eine komplette Immobilie ist gratis und werbefrei im PDF. Pro gibt es als Einmalkauf für 49,99 $ (oder 29,99 $/Jahr mit 7 Tagen Gratis-Test)." }
+      },
+      {
+        "@type": "Question",
+        "name": "Sind Zählerstände und Schlüsselanzahl im PDF enthalten?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Ja. Strom, Wasser, Gas, Heizung mit Zählerfoto sowie sämtliche Wohnungs-, Keller-, Briefkasten- und Garagenschlüssel werden sauber im A4-Protokoll aufgeführt." }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#F6F7F9; --ink:#0F172A; --muted:#475569; --border:#E2E8F0; --teal:#0F766E; }
+    * { box-sizing:border-box; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; max-width:860px; margin:0 auto; padding:32px 20px 64px; line-height:1.6; color:var(--ink); background:var(--bg); }
+    .top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:28px; }
+    .brand { color:var(--ink); font-weight:900; font-size:19px; text-decoration:none; }
+    .btn { display:inline-block; background:linear-gradient(135deg,#0D9488,#0F766E); color:#fff; padding:13px 22px; border-radius:12px; font-weight:800; text-decoration:none; font-size:15px; }
+    .card { background:#fff; border:1px solid var(--border); border-radius:18px; padding:26px; margin:20px 0; }
+    h1 { font-size:clamp(28px,4vw,42px); line-height:1.12; margin:0 0 12px; font-weight:900; }
+    h2 { margin-top:0; font-size:22px; }
+    .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:14px; }
+    .grid2 img { width:100%; border-radius:12px; border:1px solid var(--border); }
+    li { margin-bottom:8px; color:#334155; }
+    table { width:100%; border-collapse:collapse; margin-top:10px; font-size:14.5px; }
+    th, td { padding:12px; border-bottom:1px solid var(--border); text-align:left; }
+    th { background:#0F172A; color:#fff; font-size:13px; }
+    .win { color:#0F766E; font-weight:800; }
+    @media(max-width:640px){ .grid2{grid-template-columns:1fr;} }
+  </style>
+</head>
+<body>
+  <div class="top">
+    <a class="brand" href="index.html">← LeaseSnap</a>
+    <a class="btn" href="https://apps.apple.com/app/id6853953117" rel="noopener">Im App Store laden</a>
+  </div>
+
+  <h1>Wohnungsübergabeprotokoll als PDF — 100 % Offline &amp; DSGVO-nah</h1>
+  <p style="font-size:18px;color:var(--muted);">Schluss mit unordentlichen Papierformularen und teuren Vermieter-Abos: Dokumentieren Sie Einzug und Auszug mit exakten Vergleichsfotos, Zählerständen, Schlüsselliste und zwei Unterschriften direkt auf dem iPhone — selbst im Keller ohne Empfang.</p>
+  <p><a class="btn" href="https://apps.apple.com/app/id6853953117" rel="noopener">Gratis testen (1 Immobilie frei) →</a></p>
+
+  <div class="card">
+    <h2>Alles für eine streitfreie Kautionsrückgabe</h2>
+    <ul>
+      <li><strong>Zählerstände mit Beweisfoto:</strong> Strom, Wasser, Gas und Heizung inkl. Zählernummer &amp; Stichtagsfoto erfassen.</li>
+      <li><strong>Schlüsselübergabe komplett:</strong> Haus-, Wohnungs-, Keller-, Briefkasten- und Garagenschlüssel sauber protokollieren.</li>
+      <li><strong>Ghost-Overlay Vergleichskamera:</strong> Beim Auszug das originale Einzugsfoto halbtransparent einblenden — exakt derselbe Blickwinkel.</li>
+      <li><strong>Mängel markieren:</strong> Kratzer, Bohrlöcher oder Parkettschäden direkt mit rotem Kreis/Pfeil und Schnell-Tags markieren.</li>
+      <li><strong>Doppel-Unterschrift &amp; SHA-256-Prüfsumme:</strong> Vermieter und Mieter unterschreiben auf dem Display; das DIN-A4-PDF erhält einen manipulationssicheren SHA-256-Fingerabdruck.</li>
+    </ul>
+    <div class="grid2">
+      <img src="assets/demo_floor_movein.jpg" alt="Parkettboden Dokumentation beim Einzug" />
+      <img src="assets/demo_meter.jpg" alt="Zählerstand Foto im Keller" />
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Vergleich: LeaseSnap vs. Papier-PDF &amp; Cloud-Tools</h2>
+    <table>
+      <thead><tr><th>Merkmal</th><th>LeaseSnap</th><th>Papier / Cloud-Software</th></tr></thead>
+      <tbody>
+        <tr><td>Preismodell</td><td class="win">49,99 $ einmalig (oder 29,99 $/Jahr)</td><td>Laufende Abos pro Einheit</td></tr>
+        <tr><td>Datenschutz / DSGVO-nah</td><td class="win">✓ 100 % lokal, kein Konto</td><td>Fotos auf Drittservern</td></tr>
+        <tr><td>Empfang im Keller nötig?</td><td class="win">✓ Nein (komplett offline)</td><td>Sync-Fehler ohne Netz</td></tr>
+        <tr><td>Vorher/Nachher Ghost-Overlay</td><td class="win">✓ Integriert</td><td>Nicht vorhanden</td></tr>
+        <tr><td>Gratis-Start</td><td class="win">✓ 1 komplette Wohnung frei</td><td>Wasserzeichen / Demo</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card" style="text-align:center;">
+    <h2>Jetzt Kaution &amp; Nerven schützen</h2>
+    <p style="color:var(--muted);">1 Immobilie komplett gratis &amp; werbefrei · Pro: 29,99 $/Jahr (7 Tage gratis) oder 49,99 $ einmalig.</p>
+    <a class="btn" href="https://apps.apple.com/app/id6853953117" rel="noopener">LeaseSnap im App Store laden →</a>
+  </div>
+
+  <p style="text-align:center;font-size:13.5px;color:var(--muted);margin-top:28px;">
+    <a href="index.html" style="color:var(--teal);">Startseite</a> · <a href="move-in-inspection-app.html" style="color:var(--teal);">English</a> · <a href="etat-des-lieux-app.html" style="color:var(--teal);">Français</a> · <a href="acta-entrega-vivienda-app.html" style="color:var(--teal);">Español</a> · <a href="privacy.html" style="color:var(--teal);">Datenschutz</a>
+  </p>
+</body>
+</html>

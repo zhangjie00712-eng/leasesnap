@@ -4,12 +4,61 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-site-verification" content="OIrKi-jnoF3dMacrgTbxcBTo_yoTCXXT7XcFK1S3cec" />
+  <meta name="apple-itunes-app" content="app-id=6853953117" />
   <title>LeaseSnap — Offline Move-In &amp; Move-Out Rental Inspection PDF</title>
   <meta name="description" content="100% offline rental inspection & security deposit proof for indie landlords, renters & Airbnb hosts. Ghost Overlay alignment, utility meters, keys, dual signatures & SHA-256 PDFs." />
   <link rel="canonical" href="https://zhangjie00712-eng.github.io/leasesnap/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://zhangjie00712-eng.github.io/leasesnap/" />
   <meta property="og:title" content="LeaseSnap — Offline Move-In & Move-Out Inspection PDF" />
   <meta property="og:description" content="Protect security deposits offline: Ghost Overlay photos, utility meters, keys, dual signatures & SHA-256 tamper-evident PDFs." />
   <meta property="og:image" content="https://zhangjie00712-eng.github.io/leasesnap/assets/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="LeaseSnap — Offline Rental Inspection & Deposit Proof" />
+  <meta name="twitter:description" content="100% offline Move-In / Move-Out proof PDFs with Ghost Overlay, meters, keys & dual signatures." />
+  <meta name="twitter:image" content="https://zhangjie00712-eng.github.io/leasesnap/assets/og-image.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "LeaseSnap",
+    "operatingSystem": "iOS 16.0+",
+    "applicationCategory": "BusinessApplication",
+    "description": "Offline-first Move-In and Move-Out rental inspection app with Ghost Overlay camera alignment, utility meters, key inventory, dual signatures, and SHA-256 tamper-evident A4/Letter PDFs.",
+    "url": "https://zhangjie00712-eng.github.io/leasesnap/",
+    "downloadUrl": "https://apps.apple.com/app/id6853953117",
+    "image": "https://zhangjie00712-eng.github.io/leasesnap/assets/og-image.png",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "description": "1 full property free with zero app ads on PDF. Pro: $5.99/mo, $29.99/yr (7-day trial), or $49.99 lifetime."
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does LeaseSnap work offline in basements without cell signal?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. LeaseSnap stores all photos, signatures, meter readings, and PDFs locally on your iPhone with zero cloud account required." }
+      },
+      {
+        "@type": "Question",
+        "name": "Does LeaseSnap require a monthly subscription?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. Your first complete property is free with clean PDFs. Pro offers a $49.99 one-time lifetime unlock, $29.99/yr (7-day free trial), or $5.99/mo." }
+      },
+      {
+        "@type": "Question",
+        "name": "Can LeaseSnap prove photos were not edited for deposit or Airbnb disputes?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every exported PDF embeds unedited original camera photos, GPS/timestamps, dual signatures, and a SHA-256 integrity hash." }
+      }
+    ]
+  }
+  </script>
   <style>
     :root { --bg:#F6F7F9; --card:#fff; --ink:#0F172A; --muted:#475569; --border:#E2E8F0; --teal:#0F766E; --teal2:#0D9488; --soft:#F0FDFA; }
     * { box-sizing:border-box; margin:0; padding:0; }
@@ -49,9 +98,11 @@
 <header><div class="container nav">
   <a class="brand" href="index.html"><span class="logo">LS</span><span>LeaseSnap</span></a>
   <div class="links">
-    <a href="move-in-inspection-app.html">EN Guide</a>
+    <a href="move-in-inspection-app.html">EN</a>
+    <a href="airbnb-damage-claim-proof.html">Airbnb</a>
     <a href="wohnungsuebergabeprotokoll-app.html">DE</a>
     <a href="etat-des-lieux-app.html">FR</a>
+    <a href="acta-entrega-vivienda-app.html">ES</a>
     <a href="support.html">Support</a>
   </div>
 </div></header>
@@ -63,8 +114,8 @@
       <h1>Protect Security Deposits With Tamper-Evident PDFs</h1>
       <p class="lead">Line up Move-In &amp; Move-Out photos with Ghost Overlay, log utility meters &amp; keys, capture dual signatures, and lock every handover PDF with a SHA-256 fingerprint — no monthly SaaS bloat.</p>
       <div class="ctas">
-        <a class="btn btn-primary" href="#pricing">1 Property Free · $49.99 Lifetime</a>
-        <a class="btn btn-sec" href="privacy.html">100% Offline Privacy</a>
+        <a class="btn btn-primary" href="https://apps.apple.com/app/id6853953117" rel="noopener">Download on App Store — 1 Property Free →</a>
+        <a class="btn btn-sec" href="#pricing">Pricing ($49.99 Lifetime)</a>
       </div>
     </div>
     <div class="slider-card">
@@ -95,13 +146,14 @@
   <section id="pricing" class="card" style="margin-bottom:44px;text-align:center;padding:32px;">
     <h2 style="font-size:26px;font-weight:900;margin-bottom:8px;">No Forced Monthly SaaS</h2>
     <p style="color:var(--muted);margin-bottom:18px;">Start with <strong>1 full real property free</strong> (zero app ads on PDF). Upgrade only if you need unlimited units &amp; seals.</p>
-    <p style="font-weight:800;font-size:17px;color:var(--teal);">$29.99/yr (7-day trial) &nbsp;•&nbsp; $49.99 One-Time Lifetime &nbsp;•&nbsp; $5.99/mo</p>
+    <p style="font-weight:800;font-size:17px;color:var(--teal);margin-bottom:20px;">$29.99/yr (7-day trial) &nbsp;•&nbsp; $49.99 One-Time Lifetime &nbsp;•&nbsp; $5.99/mo</p>
+    <a class="btn btn-primary" href="https://apps.apple.com/app/id6853953117" rel="noopener">Download LeaseSnap on App Store →</a>
   </section>
 </main>
 
 <footer><div class="container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;">
   <span>© 2026 LeaseSnap · Offline iOS Rental Inspection</span>
-  <span><a href="privacy.html" style="color:var(--teal);">Privacy</a> · <a href="support.html" style="color:var(--teal);">Support</a> · <a href="terms.html" style="color:var(--teal);">Terms</a></span>
+  <span><a href="move-in-inspection-app.html" style="color:var(--teal);">EN Guide</a> · <a href="airbnb-damage-claim-proof.html" style="color:var(--teal);">Airbnb AirCover</a> · <a href="wohnungsuebergabeprotokoll-app.html" style="color:var(--teal);">DE</a> · <a href="etat-des-lieux-app.html" style="color:var(--teal);">FR</a> · <a href="acta-entrega-vivienda-app.html" style="color:var(--teal);">ES</a> · <a href="privacy.html" style="color:var(--teal);">Privacy</a> · <a href="support.html" style="color:var(--teal);">Support</a> · <a href="terms.html" style="color:var(--teal);">Terms</a></span>
 </div></footer>
 </body>
 </html>
