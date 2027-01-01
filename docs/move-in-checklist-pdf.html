@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="OIrKi-jnoF3dMacrgTbxcBTo_yoTCXXT7XcFK1S3cec" />
+  <meta name="apple-itunes-app" content="app-id=6853953117" />
+  <title>Free Move-In &amp; Move-Out Rental Inspection Checklist PDF Generator — LeaseSnap</title>
+  <meta name="description" content="100% browser-local free Move-In and Move-Out rental inspection checklist PDF generator. Log room conditions, utility meters, keys & dual signatures — zero signup, print to A4/Letter PDF." />
+  <link rel="canonical" href="https://zhangjie00712-eng.github.io/leasesnap/move-in-checklist-pdf.html" />
+  <meta property="og:title" content="Free Move-In & Move-Out Inspection Checklist PDF Generator" />
+  <meta property="og:description" content="Room-by-room condition checklist with utility meters, key schedule & signature lines. 100% local & printable to PDF." />
+  <meta property="og:image" content="https://zhangjie00712-eng.github.io/leasesnap/assets/og-image.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Free Move-In & Move-Out Rental Inspection Checklist PDF Generator",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web Browser",
+    "url": "https://zhangjie00712-eng.github.io/leasesnap/move-in-checklist-pdf.html",
+    "downloadUrl": "https://apps.apple.com/app/id6853953117",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <style>
+    :root { --bg:#F6F7F9; --card:#fff; --ink:#0F172A; --muted:#475569; --border:#CBD5E1; --teal:#0F766E; --soft:#F0FDFA; --ok:#047857; --warn:#B45309; --bad:#BE123C; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",sans-serif; background:var(--bg); color:var(--ink); line-height:1.45; }
+    .container { max-width:1060px; margin:0 auto; padding:0 18px; }
+    header { background:#fff; border-bottom:1px solid #E2E8F0; padding:14px 0; }
+    .nav { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; }
+    .brand { font-weight:900; font-size:18px; color:var(--ink); text-decoration:none; display:flex; align-items:center; gap:8px; }
+    .logo { width:30px; height:30px; border-radius:8px; background:linear-gradient(135deg,#14B8A6,#0F766E); color:#fff; display:grid; place-items:center; font-size:13px; font-weight:900; }
+    .nav-links a { color:var(--muted); text-decoration:none; margin-left:14px; font-size:13.5px; font-weight:600; }
+    .hero { padding:28px 0 14px; }
+    h1 { font-size:clamp(26px,3.5vw,36px); font-weight:900; margin-bottom:6px; }
+    .sub { color:var(--muted); font-size:15px; }
+    .panel { background:var(--card); border:1px solid #E2E8F0; border-radius:16px; padding:18px; margin:16px 0; box-shadow:0 2px 10px rgba(15,23,42,.04); }
+    .grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+    label { display:block; font-size:11.5px; font-weight:800; color:var(--muted); text-transform:uppercase; margin-bottom:4px; }
+    input, select { width:100%; padding:8px 10px; border:1px solid var(--border); border-radius:8px; font-size:14px; font-family:inherit; background:#fff; }
+    .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:12px 0; }
+    .stat { background:#fff; border:1px solid #E2E8F0; border-radius:12px; padding:10px; text-align:center; }
+    .stat .num { font-size:24px; font-weight:900; }
+    .stat .lbl { font-size:11px; color:var(--muted); font-weight:700; text-transform:uppercase; }
+    .btns { display:flex; flex-wrap:wrap; gap:10px; margin:12px 0; }
+    button { border:0; border-radius:10px; padding:10px 15px; font-weight:800; font-size:13.5px; cursor:pointer; }
+    .btn-teal { background:var(--teal); color:#fff; }
+    .btn-dark { background:#0F172A; color:#fff; }
+    .btn-ghost { background:#E2E8F0; color:#0F172A; }
+    .table-wrap { overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:13.5px; }
+    th, td { border-bottom:1px solid #E2E8F0; padding:9px 8px; text-align:left; vertical-align:middle; }
+    th { background:#0F172A; color:#fff; font-size:11.5px; text-transform:uppercase; }
+    .cond-btn { padding:5px 10px; border-radius:999px; font-size:11.5px; font-weight:800; border:1px solid transparent; cursor:pointer; }
+    .c-Good { background:#D1FAE5; color:var(--ok); }
+    .c-Fair { background:#FEF3C7; color:var(--warn); }
+    .c-Damaged { background:#FFE4E6; color:var(--bad); }
+    .print-only { display:none; }
+    .sig-row { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin-top:34px; }
+    .sig-box { border-top:1.5px solid #0F172A; padding-top:8px; font-size:12.5px; font-weight:700; }
+    .cta-box { background:#0F172A; color:#fff; border-radius:16px; padding:22px; margin:24px 0 36px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:14px; }
+    .cta-box a { background:#14B8A6; color:#0F172A; text-decoration:none; padding:12px 18px; border-radius:10px; font-weight:900; font-size:14px; }
+    @media(max-width:780px){ .grid3{grid-template-columns:1fr;} .stats{grid-template-columns:repeat(2,1fr);} }
+    @media print {
+      body { background:#fff; }
+      header, .no-print, .cta-box { display:none !important; }
+      .print-only { display:block !important; }
+      .panel { border:0; box-shadow:none; padding:0; margin:10px 0; }
+      th { background:#0F172A !important; color:#fff !important; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+      .cond-btn { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+      .col-del { display:none !important; }
+      input { border:0; padding:2px 0; }
+    }
+  </style>
+</head>
+<body>
+<header><div class="container nav">
+  <a class="brand" href="index.html"><span class="logo">LS</span><span>LeaseSnap</span></a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="deposit-deduction-calculator.html">Deposit Calculator</a>
+    <a href="property-inventory-app-uk.html">UK Inventory</a>
+    <a href="airbnb-damage-claim-proof.html">Airbnb Proof</a>
+  </div>
+</div></header>
+
+<main class="container">
+  <section class="hero no-print">
+    <h1>Free Move-In &amp; Move-Out Inspection Checklist PDF</h1>
+    <p class="sub">100% browser-local — your tenancy data stays on your device. Check every room, record meter readings &amp; keys, and print a signed A4/Letter PDF.</p>
+  </section>
+
+  <div class="print-only" style="margin-bottom:14px;border-bottom:3px solid #0F766E;padding-bottom:8px;">
+    <div style="font-size:21px;font-weight:900;">RENTAL MOVE-IN / MOVE-OUT INSPECTION REPORT</div>
+    <div id="printMeta" style="font-size:12px;color:#475569;margin-top:4px;"></div>
+  </div>
+
+  <section class="panel no-print">
+    <div class="grid3">
+      <div><label for="mType">Inspection Type</label><select id="mType" onchange="render()"><option>Move-In</option><option>Move-Out</option><option>Periodic</option></select></div>
+      <div><label for="mAddr">Property Address</label><input id="mAddr" value="742 Oakwood Ave, Apt 4B" oninput="render()" /></div>
+      <div><label for="mDate">Date</label><input id="mDate" type="date" oninput="render()" /></div>
+      <div><label for="mLandlord">Landlord / Agent</label><input id="mLandlord" value="Jordan Taylor" oninput="render()" /></div>
+      <div><label for="mTenant">Tenant Name(s)</label><input id="mTenant" value="Alex Rivera" oninput="render()" /></div>
+      <div><label for="mDeposit">Security Deposit Held</label><input id="mDeposit" value="$1,800" oninput="render()" /></div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="stat"><div class="num" id="stTotal">0</div><div class="lbl">Checked Items</div></div>
+    <div class="stat"><div class="num" id="stGood" style="color:var(--ok);">0</div><div class="lbl">Good</div></div>
+    <div class="stat"><div class="num" id="stFair" style="color:var(--warn);">0</div><div class="lbl">Fair</div></div>
+    <div class="stat"><div class="num" id="stDmg" style="color:var(--bad);">0</div><div class="lbl">Damaged</div></div>
+  </section>
+
+  <div class="btns no-print">
+    <button class="btn-dark" onclick="window.print()">Print / Save A4 PDF</button>
+    <button class="btn-teal" onclick="addRow()">+ Add Custom Item</button>
+    <button class="btn-ghost" onclick="resetDefault()">Reset Template</button>
+  </div>
+
+  <section class="panel">
+    <h2 style="font-size:17px;margin-bottom:10px;">Room-by-Room Condition Checklist</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Room / Area</th><th>Item</th><th>Condition (Click)</th><th>Notes / Pre-existing Marks</th><th class="col-del">Del</th></tr></thead>
+        <tbody id="rowsBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2 style="font-size:17px;margin-bottom:10px;">Utility Meters &amp; Key Handover</h2>
+    <div class="grid3">
+      <div><label for="uElec">Electricity Reading (kWh)</label><input id="uElec" placeholder="e.g. 14280" oninput="saveMeta()" /></div>
+      <div><label for="uWater">Water Reading</label><input id="uWater" placeholder="e.g. 00841" oninput="saveMeta()" /></div>
+      <div><label for="uGas">Gas / Heating Reading</label><input id="uGas" placeholder="e.g. 03922" oninput="saveMeta()" /></div>
+      <div><label for="kFront">Front Door Keys</label><input id="kFront" value="2" oninput="saveMeta()" /></div>
+      <div><label for="kMail">Mailbox / Storage Keys</label><input id="kMail" value="1" oninput="saveMeta()" /></div>
+      <div><label for="kFob">Garage / Building Fobs</label><input id="kFob" value="1" oninput="saveMeta()" /></div>
+    </div>
+    <div class="sig-row print-only">
+      <div class="sig-box" id="sigL">Landlord / Agent Signature &amp; Date</div>
+      <div class="sig-box" id="sigT">Tenant Signature &amp; Date</div>
+    </div>
+  </section>
+
+  <section class="cta-box no-print">
+    <div>
+      <div style="font-weight:900;font-size:18px;margin-bottom:4px;">Want Photo Proof Matched With Ghost Overlay &amp; SHA-256 Lock?</div>
+      <div style="color:#CBD5E1;font-size:14px;">Get <strong>LeaseSnap on iPhone</strong> — 100% offline, 1 full property free, zero PDF ads.</div>
+    </div>
+    <a href="https://apps.apple.com/app/id6853953117" rel="noopener">Download LeaseSnap Free →</a>
+  </section>
+</main>
+
+<script>
+const KEY = 'leasesnap_checklist_v1';
+const META_KEY = 'leasesnap_checklist_meta_v1';
+const DEFAULT_ITEMS = [
+  { room:'Entryway', item:'Front door, lock & frame', cond:'Good', notes:'' },
+  { room:'Living Room', item:'Walls, ceiling & baseboards', cond:'Good', notes:'' },
+  { room:'Living Room', item:'Flooring / carpet', cond:'Good', notes:'' },
+  { room:'Kitchen', item:'Oven, stovetop & hood', cond:'Good', notes:'' },
+  { room:'Kitchen', item:'Refrigerator & freezer', cond:'Good', notes:'' },
+  { room:'Kitchen', item:'Sink, faucet & cabinets', cond:'Good', notes:'' },
+  { room:'Bedroom 1', item:'Walls, windows & blinds', cond:'Good', notes:'' },
+  { room:'Bedroom 1', item:'Closet doors & shelving', cond:'Good', notes:'' },
+  { room:'Bathroom', item:'Toilet, shower, caulk & grout', cond:'Good', notes:'' },
+  { room:'Bathroom', item:'Vanity, mirror & exhaust fan', cond:'Good', notes:'' },
+  { room:'Safety', item:'Smoke & CO detectors tested', cond:'Good', notes:'' }
+];
+
+let rows = [];
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(rows)); }catch(e){} }
+function saveMeta(){
+  try{
+    localStorage.setItem(META_KEY, JSON.stringify({
+      uElec: document.getElementById('uElec').value,
+      uWater: document.getElementById('uWater').value,
+      uGas: document.getElementById('uGas').value,
+      kFront: document.getElementById('kFront').value,
+      kMail: document.getElementById('kMail').value,
+      kFob: document.getElementById('kFob').value
+    }));
+  }catch(e){}
+}
+function load(){
+  const d = document.getElementById('mDate');
+  if(!d.value) d.value = new Date().toISOString().slice(0,10);
+  try{ rows = JSON.parse(localStorage.getItem(KEY)) || JSON.parse(JSON.stringify(DEFAULT_ITEMS)); }catch(e){ rows = JSON.parse(JSON.stringify(DEFAULT_ITEMS)); }
+  try{
+    const m = JSON.parse(localStorage.getItem(META_KEY) || '{}');
+    ['uElec','uWater','uGas','kFront','kMail','kFob'].forEach(id=>{ if(m[id] !== undefined) document.getElementById(id).value = m[id]; });
+  }catch(e){}
+  render();
+}
+function cycleCond(i){
+  const order = ['Good','Fair','Damaged'];
+  rows[i].cond = order[(order.indexOf(rows[i].cond)+1)%3];
+  save(); render();
+}
+function updateField(i, f, v){ rows[i][f] = v; save(); }
+function addRow(){
+  rows.push({ room:'Other', item:'New item', cond:'Good', notes:'' });
+  save(); render();
+}
+function delRow(i){ rows.splice(i,1); save(); render(); }
+function resetDefault(){
+  if(confirm('Reset checklist to default template?')){
+    rows = JSON.parse(JSON.stringify(DEFAULT_ITEMS));
+    save(); render();
+  }
+}
+function esc(s){ return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function render(){
+  const type = document.getElementById('mType').value;
+  const addr = document.getElementById('mAddr').value;
+  const date = document.getElementById('mDate').value;
+  const ll = document.getElementById('mLandlord').value;
+  const tn = document.getElementById('mTenant').value;
+  const dep = document.getElementById('mDeposit').value;
+  document.getElementById('printMeta').textContent = `${type}  |  ${addr}  |  Date: ${date}  |  Deposit: ${dep}`;
+  document.getElementById('sigL').textContent = `Landlord / Agent: ${ll || '_________'}   Date: ${date}`;
+  document.getElementById('sigT').textContent = `Tenant: ${tn || '_________'}   Date: ${date}`;
+  document.getElementById('rowsBody').innerHTML = rows.map((r,i)=>`<tr>
+    <td><input value="${esc(r.room)}" onchange="updateField(${i},'room',this.value)" /></td>
+    <td><input value="${esc(r.item)}" onchange="updateField(${i},'item',this.value)" /></td>
+    <td><button type="button" class="cond-btn c-${r.cond}" onclick="cycleCond(${i})">${r.cond}</button></td>
+    <td><input value="${esc(r.notes)}" placeholder="e.g. minor scuff" onchange="updateField(${i},'notes',this.value)" /></td>
+    <td class="col-del"><button type="button" class="btn-ghost" style="padding:4px 8px;font-size:11.5px;" onclick="delRow(${i})">×</button></td>
+  </tr>`).join('');
+  document.getElementById('stTotal').textContent = rows.length;
+  document.getElementById('stGood').textContent = rows.filter(x=>x.cond==='Good').length;
+  document.getElementById('stFair').textContent = rows.filter(x=>x.cond==='Fair').length;
+  document.getElementById('stDmg').textContent = rows.filter(x=>x.cond==='Damaged').length;
+}
+load();
+</script>
+</body>
+</html>
