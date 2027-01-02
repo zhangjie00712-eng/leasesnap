@@ -4,10 +4,11 @@ Launch **LeaseSnap** into the massive vacuum across **DE (`Wohnungsübergabeprot
 
 ---
 
-## Day 1 — Launch Setup
-1. Generate 20 Promo Codes in App Store Connect (`LeaseSnap Pro Lifetime` or `Annual`).
-2. Submit `https://zhangjie00712-eng.github.io/leasesnap/sitemap.xml` to Google Search Console (targets `move in inspection app`, `wohnungsübergabeprotokoll app`, `etat des lieux app`).
-3. Claim free **\$100 Apple Search Ads** credit (wait for 5+ ratings before turning spend on).
+## Day 1 — Launch Setup (`App ID: 6853953117`)
+1. Verify WorldFirst and website App Store links (`https://apps.apple.com/app/id6853953117`) once `READY_FOR_SALE`.
+2. Generate 20 Promo Codes in App Store Connect (`LeaseSnap Pro Lifetime` or `Annual`).
+3. Submit `https://zhangjie00712-eng.github.io/leasesnap/sitemap.xml` to Google Search Console (13 pages, `100/100` SEO audit, targets `move in inspection app`, `property inventory app uk`, `wohnungsübergabeprotokoll app`, `etat des lieux app`).
+4. Bookmark Apple Ads Advanced (`Account ID 27133940`, promo credit active) — wait for 5+ authentic ratings before scaling spend.
 
 ---
 
@@ -24,6 +25,10 @@ Launch **LeaseSnap** into the massive vacuum across **DE (`Wohnungsübergabeprot
 - **Title:** *Quick offline checkout inspection app for Airbnb hosts — line up exact guest check-in vs check-out photos with timestamp + GPS proof*
 - **Body:** Ghost Overlay lets you (or your cleaner) match the exact check-in framing in 3 seconds, circle new damage, and generate a clean SHA-256 PDF for claims. Giving away 10 Pro codes for hosts who want to try it on their next turnover.
 
+## Day 4B — `r/UKLandlords` (England *Renters' Rights Act* Hook!)
+- **Title:** *With Section 21 gone and rolling periodic tenancies here, I built an offline UK Check-In / Mid-Term / Check-Out inventory app (1 property free, giving away codes)*
+- **Body:** Under the **Renters' Rights Act**, there's no fixed-term reset point anymore — any Section 8 (Ground 12/13/15) or DPS/TDS/MyDeposits dispute depends on a watertight timestamped trail from day one plus regular **4–6 month mid-term inspections**. Built **LeaseSnap** for iPhone: 100% offline, Ghost Overlay matching against original check-in angles, meter photos + key schedule, dual signatures, and a SHA-256 A4 PDF. Free browser checklist tool: https://zhangjie00712-eng.github.io/leasesnap/move-in-checklist-pdf.html — comment your unit count for a free Pro code!
+
 ## Day 5 — German `r/wohnen` / Facebook Vermieter Groups (`de-DE` — Huge Blue Ocean!)
 > Hallo zusammen! Viele suchen für den Ein- oder Auszug ein einfaches **Wohnungsübergabeprotokoll ohne teures Monatsabo**. Ich habe **LeaseSnap** fürs iPhone gebaut: **100 % offline & DSGVO-nah (kein Konto nötig)**, Überlagerungs-Kamera für exakt gleiche Einzugs-/Auszugsfotos, **Zählerstände (Strom/Wasser/Gas/Heizung) mit Foto**, **Schlüsselprotokoll**, **Doppel-Unterschrift** direkt auf dem Display und sauberes **A4-PDF mit SHA-256-Siegel** (ohne Werbung). 1 echtes Objekt ist komplett gratis. Schreibt gern **„PROTOKOLL"** in die Kommentare für einen kostenlosen Pro-Code zum Testen!
 
@@ -39,8 +44,16 @@ Launch **LeaseSnap** into the massive vacuum across **DE (`Wohnungsübergabeprot
 
 ---
 
-## Days 11–14 — \$100 Apple Search Ads Exact-Match Starter (After 5+ Ratings)
-- **US/UK:** `[move in inspection]`, `[rental inspection app]`, `[move out checklist]`, `[security deposit proof]`, `[landlord walkthrough]`
-- **DE:** `[wohnungsübergabeprotokoll]`, `[übergabeprotokoll app]`, `[übergabeprotokoll wohnung]` (very low CPT — goldmine!)
-- **FR:** `[etat des lieux]`, `[etat des lieux pdf]`
-- **Negatives:** `home inspector certification`, `car inspection`, `vehicle`, `free game`, `android`
+## Days 11–14 — Apple Ads Advanced Exact-Match Starter (`Account ID 27133940`, Only AFTER 5+ Ratings!)
+
+> **2027 Verified Guardrail (per `AGENTS.md`):** Total test budget **`¥350`** (`¥45/day` cap), **Advanced Mode + Strict Exact Match ONLY (`Search Match` OFF, Broad Match OFF)**, **separate US from UK/DE/FR** to protect European low-CPT blue oceans.
+
+| Campaign (Geo-Isolated) | Exact-Match Target Keywords | Verified Top 3 Signal |
+| --- | --- | --- |
+| **LeaseSnap-DE-Exact** | `[wohnungsübergabeprotokoll]`<br>`[übergabeprotokoll app]`<br>`[übergabeprotokoll wohnung]` | **Top 1 Blue Ocean: `2 / 0 / 2` ratings!** |
+| **LeaseSnap-GB-Exact** | `[check in inventory]`<br>`[property inventory]`<br>`[rental inspection app]` | `#1` only `3` ratings; UK Renters' Rights Act tailwind |
+| **LeaseSnap-FR-Exact** | `[etat des lieux]`<br>`[etat des lieux pdf]` | High-intent statutory requirement |
+| **LeaseSnap-US-Exact** | `[move in inspection]`<br>`[move out checklist]`<br>`[security deposit proof]` | Isolated from EU to prevent US CPT bleed |
+
+- **Negative Keywords:** `airbnb inspection` (official Airbnb/Vrbo dominance), `cleaning photo app`, `home inspector certification`, `car inspection`, `vehicle`, `free game`, `android`
+- **Decision Rule:** Cut zero-trial keywords after 15–20 taps; scale winning blue-ocean terms +10–15% every few days.
